@@ -1,7 +1,7 @@
 ---
 author: tonym128
 comments: false
-date: 2026-10-30 00:00:00+00:00
+date: 2026-10-29 00:00:00+00:00
 title: "From Arduboy to PlayStation: What It Takes to Build Games with AI on Every System"
 layout: single
 excerpt: "A journey through building games with AI on the Arduboy, ESP32, NES, Mega Drive, N64, PlayStation 1, the web and VR. What each machine's constraints taught me, where the development time really went, and the pipelines that made it work."
