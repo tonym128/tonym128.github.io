@@ -8,6 +8,13 @@ header:
 excerpt: "Hi, I’m Tony. I’m a software engineer, and this is my digital workshop for technical and creative experiments."
 
 feature_row:
+  - image_path: /images/2026/12/chgame-hero-og-opt.jpg
+    alt: "CHGame Uber Console"
+    title: "CHGame Uber Console"
+    excerpt: "All 16 of my handheld and retro games (CHGame, Arduboy, Arduboy FX, NES and ESP32) in one offline browser console with anonymised global leaderboards and private friend teams, hosted on Sovereign Forge."
+    url: "/2026/12/15/chgame-uber-console-on-sovereign-forge.html"
+    btn_label: "Read More"
+    btn_class: "btn--primary"
   - image_path: /images/2026/10/30/lantern-moth-title.gif
     alt: "From Arduboy to PlayStation"
     title: "From Arduboy to PlayStation"
@@ -64,13 +71,6 @@ feature_row:
     url: "/2021/08/25/the-time-i-uploaded-3000-videos-to-youtube.html"
     btn_label: "Read More"
     btn_class: "btn--primary"
-  - image_path: /images/2019/04/Badge-opt.jpg
-    alt: "Building your own game console"
-    title: "Building your own game console"
-    excerpt: "The fun and challenging journey of designing and building a custom hardware game console."
-    url: "/2019/04/21/building-your-own-game-console.html"
-    btn_label: "Read More"
-    btn_class: "btn--primary"
 ---
 
 {% include feature_row %}
@@ -111,6 +111,10 @@ feature_row:
   }
   .feature__item .archive__item-teaser img[src*="lantern-moth-title"] {
     object-position: center 20%;
+  }
+  .feature__item .archive__item-teaser img[src*="chgame-hero-og"] {
+    object-fit: contain;
+    background: #0b1022;
   }
   /* Push the button to the bottom of the card */
   .feature__item .archive__item-body {
