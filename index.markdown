@@ -12,7 +12,7 @@ feature_row:
     alt: "Another World on the 1983 NES"
     title: "Another World on the NES"
     excerpt: "Running Éric Chahi's original 1991 bytecode natively on a 1.79 MHz 6502 inside a 1 MB MMC5 cartridge — with Oklab colour plans, PRG-RAM shadow diffing (+32.8% FPS), dynamic $3F00 backdrops, and 2A03 DPCM audio."
-    url: "/2026/12/22/porting-another-world-to-nes-6502-mmc5.html"
+    url: "/2026/12/21/porting-another-world-to-nes-6502-mmc5.html"
     btn_label: "Read More"
     btn_class: "btn--primary"
   - image_path: /images/2026/12/chgame-hero-og-opt.jpg

@@ -1,7 +1,7 @@
 ---
 author: tonym128
 comments: false
-date: 2026-12-22 10:00:00+00:00
+date: 2026-12-21 10:00:00+00:00
 title: "Another World on the 1983 NES: Original Bytecode on a 1.79 MHz 6502"
 layout: single
 excerpt: "After porting Another World to a $5 ESP32, I went the other direction: running Éric Chahi's original 1991 bytecode natively on a 1.79 MHz NES using a 1 MB MMC5 cartridge, Oklab colour plans, PRG-RAM shadow diffing, and 2A03 DPCM audio."
