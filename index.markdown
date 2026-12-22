@@ -8,6 +8,13 @@ header:
 excerpt: "Hi, I’m Tony. I’m a software engineer, and this is my digital workshop for technical and creative experiments."
 
 feature_row:
+  - image_path: /images/2026/12/another-nes-poster.jpg
+    alt: "Another World on the 1983 NES"
+    title: "Another World on the NES"
+    excerpt: "Running Éric Chahi's original 1991 bytecode natively on a 1.79 MHz 6502 inside a 1 MB MMC5 cartridge — with Oklab colour plans, PRG-RAM shadow diffing (+32.8% FPS), dynamic $3F00 backdrops, and 2A03 DPCM audio."
+    url: "/2026/12/22/porting-another-world-to-nes-6502-mmc5.html"
+    btn_label: "Read More"
+    btn_class: "btn--primary"
   - image_path: /images/2026/12/chgame-hero-og-opt.jpg
     alt: "CHGame Uber Console"
     title: "CHGame Uber Console"
@@ -62,13 +69,6 @@ feature_row:
     title: "TexGen"
     excerpt: "Creating TexGen, a lightweight JavaScript library for generating procedural GLSL textures on the fly."
     url: "/2026/03/04/texgen-procedural-texture-generator.html"
-    btn_label: "Read More"
-    btn_class: "btn--primary"
-  - image_path: /images/2021/08/1-metrics-overview-opt.jpg
-    alt: "The Time I Uploaded 3000 videos to YouTube"
-    title: "The Time I Uploaded 3000 videos to YouTube"
-    excerpt: "The story of an automation project that generated and uploaded 3,000 videos to YouTube in six months."
-    url: "/2021/08/25/the-time-i-uploaded-3000-videos-to-youtube.html"
     btn_label: "Read More"
     btn_class: "btn--primary"
 ---
