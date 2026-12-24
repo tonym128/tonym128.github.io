@@ -1,0 +1,2340 @@
+{
+ "version": "1.0.0",
+ "itch": "",
+ "ready": 26,
+ "soon": [
+  {
+   "key": "ega",
+   "title": "DOS with an EGA card",
+   "year": 1984,
+   "machine": "a PC with the graphics card from before VGA",
+   "picture": "320x200, 16 colours",
+   "state": "Being planned. There is nothing to play yet.",
+   "group": "coming-next",
+   "url": "/beyond-the-fissure/on/coming-next/#ega",
+   "badge": "/images/2026/12/fissure/badges/ega.svg"
+  },
+  {
+   "key": "mastersystem",
+   "title": "Master System",
+   "year": 1985,
+   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
+   "picture": "16 or more of 64 colours",
+   "state": "In the works, together with the Game Gear. There is nothing to play yet.",
+   "group": "coming-next",
+   "url": "/beyond-the-fissure/on/coming-next/#mastersystem",
+   "badge": "/images/2026/12/fissure/badges/mastersystem.svg"
+  },
+  {
+   "key": "gamegear",
+   "title": "Game Gear",
+   "year": 1990,
+   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
+   "picture": "160 pixels wide, 16 or more of 4096 colours",
+   "state": "In the works, together with the Master System. There is nothing to play yet.",
+   "group": "coming-next",
+   "url": "/beyond-the-fissure/on/coming-next/#gamegear",
+   "badge": "/images/2026/12/fissure/badges/gamegear.svg"
+  },
+  {
+   "key": "gbc",
+   "title": "Game Boy Color",
+   "year": 1998,
+   "machine": "an 8-bit processor at up to 8.4 MHz, 32 KB of memory",
+   "picture": "160 pixels wide, four colours in a tile",
+   "state": "Being planned. There is nothing to play yet.",
+   "group": "coming-next",
+   "url": "/beyond-the-fissure/on/coming-next/#gbc",
+   "badge": "/images/2026/12/fissure/badges/gbc.svg"
+  }
+ ],
+ "groups": {
+  "gamecube-wii": {
+   "title": "GameCube and Wii",
+   "line": "2001 and 2006",
+   "consoles": [
+    "gamecube",
+    "wii"
+   ]
+  },
+  "first-start": {
+   "title": "Still waiting for a first start",
+   "line": "PS Vita, Wii U and Switch",
+   "consoles": [
+    "vita",
+    "wiiu",
+    "switch"
+   ]
+  },
+  "coming-next": {
+   "title": "Coming next",
+   "line": "EGA, Master System, Game Gear and Game Boy Color",
+   "consoles": [
+    "ega",
+    "mastersystem",
+    "gamegear",
+    "gbc"
+   ]
+  }
+ },
+ "consoles": [
+  {
+   "key": "nes",
+   "title": "NES",
+   "year": 1983,
+   "kind": "home",
+   "machine": "6502 at 1.79 MHz, 2 KB of memory",
+   "picture": "160x96, up to 13 colours",
+   "run": "Any emulator that knows the MMC5 mapper (Mesen is the one we test in), or a flash cartridge with MMC5.",
+   "buttons": "A runs, shoots and carries on; up jumps; Start skips the prologue; Select restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-nes.nes",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-nes.nes",
+     "label": "Cartridge (.nes)",
+     "size": "0.5 MB",
+     "sha256": "78167c2814c4d93da9a6a8b4cf883d38938782192f5ab2f6024f57fc9840294e"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "agnes",
+     "finished": true,
+     "speed": "40 to 65",
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "40 to 65%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/nes/",
+   "badge": "/images/2026/12/fissure/badges/nes.svg",
+   "before": "chgame",
+   "after": "amiga500"
+  },
+  {
+   "key": "amiga500",
+   "title": "Amiga 500",
+   "year": 1987,
+   "kind": "home",
+   "machine": "68000 at 7.1 MHz, 1 MB of memory, floppy disks",
+   "picture": "320x200, 16 of 4096 colours",
+   "run": "Unzip it and put the disk in the first drive of an Amiga 500 with 1 MB of memory (512 KB and the usual expansion), in FS-UAE, WinUAE or another emulator, or write it to a floppy. It starts by itself.",
+   "buttons": "Joystick in the second port: fire acts, up or a second button jumps. Or the cursor keys and space",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-amiga500.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga500.zip",
+     "label": "Floppy disk (.adf)",
+     "size": "0.5 MB",
+     "sha256": "c0cd857b9be864f1b753a6a155f6b71a77ff8f8ba258e62fe330c331e855cbe3"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PUAE",
+     "finished": true,
+     "speed": 88,
+     "off": 0.67,
+     "sound": 0.8,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "88%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/amiga500/",
+   "badge": "/images/2026/12/fissure/badges/amiga500.svg",
+   "before": "nes",
+   "after": "megadrive"
+  },
+  {
+   "key": "megadrive",
+   "title": "Mega Drive",
+   "year": 1988,
+   "kind": "home",
+   "machine": "68000 at 7.7 MHz, 64 KB of memory",
+   "picture": "208x160, 16 of 512 colours",
+   "run": "Any Mega Drive or Genesis emulator, or a flash cartridge. If yours wants a file called .md or .bin, rename it.",
+   "buttons": "A or B acts, C or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-megadrive.gen",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-megadrive.gen",
+     "label": "Cartridge (.gen)",
+     "size": "4.2 MB",
+     "sha256": "f54e81cb5d566aac210ebe673e383bbc4a692d827110e63feb5dfaa3f2d523d3"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PicoDrive",
+     "finished": true,
+     "speed": 99,
+     "off": 2.48,
+     "sound": 0.93,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "Genesis Plus GX",
+     "finished": true,
+     "speed": 99,
+     "off": 2.75,
+     "sound": 0.91,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "99%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=megadrive"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/megadrive/",
+   "badge": "/images/2026/12/fissure/badges/megadrive.svg",
+   "before": "amiga500",
+   "after": "snes"
+  },
+  {
+   "key": "snes",
+   "title": "Super Nintendo",
+   "year": 1990,
+   "kind": "home",
+   "machine": "65816 at up to 3.58 MHz, 128 KB of memory",
+   "picture": "224x160, 16 colours",
+   "run": "Snes9x or bsnes. The first file wants a cartridge with an SA-1 chip; the plain one runs on any flash cartridge that takes 4 MB.",
+   "buttons": "B or Y acts, A, X or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-snes.sfc",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes.sfc",
+     "label": "Cartridge with SA-1 (.sfc)",
+     "size": "4.2 MB",
+     "sha256": "845031f5ea981ac26768149d7c16cb715e933a43f42d5da24eafe74f71a2c7a1"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
+     "label": "Plain cartridge (.sfc)",
+     "size": "4.2 MB",
+     "sha256": "4a4b8ac19feb5d17178d6c7d36dba7ac96b532547286a7ac839b1f5e7f8046fe"
+    }
+   ],
+   "checks": [
+    {
+     "file": "SA-1",
+     "emulator": "Snes9x",
+     "finished": true,
+     "speed": 98,
+     "off": 1.52,
+     "sound": 0.9,
+     "buttons": true
+    },
+    {
+     "file": "SA-1",
+     "emulator": "bsnes",
+     "finished": true,
+     "speed": 97,
+     "off": 2.05,
+     "sound": 0.88,
+     "buttons": true
+    },
+    {
+     "file": "plain",
+     "emulator": "Snes9x",
+     "finished": true,
+     "speed": 97,
+     "off": 1.73,
+     "sound": 0.86,
+     "buttons": true
+    },
+    {
+     "file": "plain",
+     "emulator": "bsnes",
+     "finished": true,
+     "speed": 97,
+     "off": 2.37,
+     "sound": 0.89,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97 to 98%",
+   "play": [
+    {
+     "label": "Play online (SA-1)",
+     "url": "/beyond-the-fissure/emulator/?on=snes"
+    },
+    {
+     "label": "Play online (plain)",
+     "url": "/beyond-the-fissure/emulator/?on=snes-plain"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/snes/",
+   "badge": "/images/2026/12/fissure/badges/snes.svg",
+   "before": "megadrive",
+   "after": "amiga"
+  },
+  {
+   "key": "amiga",
+   "title": "Amiga 1200",
+   "year": 1992,
+   "kind": "home",
+   "machine": "68020 at 14 MHz, 2 MB of memory",
+   "picture": "320x200, 16 of 4096 colours",
+   "run": "A hard disk image (.hdf) that starts by itself. In FS-UAE or WinUAE choose an Amiga 1200 and add it as a hard drive.",
+   "buttons": "Joystick in the second port: fire acts, up or a second button jumps. Or the cursor keys and space. Esc leaves",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-amiga.hdf",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga.hdf",
+     "label": "Hard disk image (.hdf)",
+     "size": "8.4 MB",
+     "sha256": "74b9223551bca4ee0ff4330f9bd8ad95119a1b268df7bd8585756c6a1e409b85"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PUAE",
+     "finished": true,
+     "speed": 96,
+     "off": 0.17,
+     "sound": 0.82,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "96%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/amiga/",
+   "badge": "/images/2026/12/fissure/badges/amiga.svg",
+   "before": "snes",
+   "after": "3do"
+  },
+  {
+   "key": "3do",
+   "title": "3DO",
+   "year": 1993,
+   "kind": "home",
+   "machine": "ARM60 at 12.5 MHz with a graphics and a sound chip, 3 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "There is no download yet: see below.",
+   "buttons": "A or C acts, B or up jumps, Start pauses",
+   "files": [],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Opera",
+     "finished": true,
+     "speed": 97,
+     "off": 0.47,
+     "sound": 0.96,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "There is no download yet. The disc has 3DO's own system files on it, and nobody has been found who can give a licence for them.",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/3do/",
+   "badge": "/images/2026/12/fissure/badges/3do.svg",
+   "before": "amiga",
+   "after": "jaguar"
+  },
+  {
+   "key": "jaguar",
+   "title": "Atari Jaguar",
+   "year": 1993,
+   "kind": "home",
+   "machine": "68000 at 13.3 MHz with two chips of Atari's own, 2 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Virtual Jaguar or BigPEmu, or a flash cartridge.",
+   "buttons": "A or B acts, C or up jumps, Pause pauses, Option restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-jaguar.j64",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-jaguar.j64",
+     "label": "Cartridge (.j64)",
+     "size": "2.1 MB",
+     "sha256": "91855ee93a448e8ff41390791025e9d3b7a0b2c7e4513d995e0bb5308a4b6f06"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Virtual Jaguar",
+     "finished": true,
+     "speed": 97,
+     "off": 0.17,
+     "sound": 0.87,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/jaguar/",
+   "badge": "/images/2026/12/fissure/badges/jaguar.svg",
+   "before": "3do",
+   "after": "ps1"
+  },
+  {
+   "key": "ps1",
+   "title": "PlayStation",
+   "year": 1994,
+   "kind": "home",
+   "machine": "R3000A at 33.9 MHz, 2 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Unzip, keep the two files together, and open the .cue in DuckStation, PCSX-ReARMed or another emulator.",
+   "buttons": "Cross acts, Circle or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ps1.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps1.zip",
+     "label": "Disc (.bin and .cue)",
+     "size": "0.5 MB",
+     "sha256": "5d3fbfdef08beaa3a5b4bf99d71b4862242721a6aaa69458afe4a48423dee9ab"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PCSX-ReARMed",
+     "finished": true,
+     "speed": 94,
+     "off": 0.15,
+     "sound": 0.94,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "SwanStation",
+     "finished": true,
+     "speed": 97,
+     "off": 0.15,
+     "sound": 0.92,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "94 to 97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ps1/",
+   "badge": "/images/2026/12/fissure/badges/ps1.svg",
+   "before": "jaguar",
+   "after": "32x"
+  },
+  {
+   "key": "32x",
+   "title": "Sega 32X",
+   "year": 1994,
+   "kind": "home",
+   "machine": "two SH-2s at 23 MHz, 256 KB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "PicoDrive or another emulator that knows the 32X. On hardware it needs a Mega Drive with the 32X on top.",
+   "buttons": "B acts, C or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-32x.32x",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-32x.32x",
+     "label": "Cartridge (.32x)",
+     "size": "4.2 MB",
+     "sha256": "d70ed4e8c2226a9a3e2729261bbd7d520f832e059ec29fb5f674c428192431ba"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PicoDrive",
+     "finished": true,
+     "speed": 99,
+     "off": 0.18,
+     "sound": 0.95,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "99%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/32x/",
+   "badge": "/images/2026/12/fissure/badges/32x.svg",
+   "before": "ps1",
+   "after": "saturn"
+  },
+  {
+   "key": "saturn",
+   "title": "Sega Saturn",
+   "year": 1994,
+   "kind": "home",
+   "machine": "two SH-2s at 28.6 MHz, 2 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Unzip, keep the two files together, and open the .cue.",
+   "buttons": "A or B acts, C or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-saturn.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-saturn.zip",
+     "label": "Disc (.iso and .cue)",
+     "size": "1.2 MB",
+     "sha256": "509a6e3151c837f18ac7f44e199ab8ff8a370b1029c4f574a52224dd5318f94b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Yabause",
+     "finished": true,
+     "speed": 97,
+     "off": 0.17,
+     "sound": 0.95,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/saturn/",
+   "badge": "/images/2026/12/fissure/badges/saturn.svg",
+   "before": "32x",
+   "after": "n64"
+  },
+  {
+   "key": "n64",
+   "title": "Nintendo 64",
+   "year": 1996,
+   "kind": "home",
+   "machine": "R4300 at 93.75 MHz, 4 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "ParaLLEl N64 or gopher64, or a flash cartridge.",
+   "buttons": "The B button acts, up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-n64.z64",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-n64.z64",
+     "label": "Cartridge (.z64)",
+     "size": "1.1 MB",
+     "sha256": "f9adcea3fe8a6fc29bda24dfa2ec38e4ca09bd0aa0b22fb62c242a0483e610b5"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "ParaLLEl N64",
+     "finished": true,
+     "speed": 103,
+     "off": 1.88,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "103%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/n64/",
+   "badge": "/images/2026/12/fissure/badges/n64.svg",
+   "before": "saturn",
+   "after": "dreamcast"
+  },
+  {
+   "key": "dreamcast",
+   "title": "Dreamcast",
+   "year": 1998,
+   "kind": "home",
+   "machine": "SH-4 at 200 MHz, 16 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Flycast, or a recorded CD on a console that can read one. It starts by itself.",
+   "buttons": "A or X acts, B, Y or up jumps, the left trigger or Start restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dreamcast.cdi",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dreamcast.cdi",
+     "label": "Disc image (.cdi)",
+     "size": "2.9 MB",
+     "sha256": "b3908601ef98a0bb6557942c5d9a73ca6f4979c191905b480e167589c4eba178"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Flycast",
+     "finished": true,
+     "speed": 100,
+     "off": 0.0,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/dreamcast/",
+   "badge": "/images/2026/12/fissure/badges/dreamcast.svg",
+   "before": "n64",
+   "after": "ps2"
+  },
+  {
+   "key": "ps2",
+   "title": "PlayStation 2",
+   "year": 2000,
+   "kind": "home",
+   "machine": "Emotion Engine at 294.9 MHz, 32 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "An .elf for a homebrew launcher such as uLaunchELF, or PCSX2 with your own console's BIOS.",
+   "buttons": "Cross should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ps2.elf",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps2.elf",
+     "label": "Program (.elf)",
+     "size": "0.7 MB",
+     "sha256": "cddb514bf80c3103d381e0f9baa83ff77c6234fef3217b0565e29e44b59a071b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PCSX2",
+     "finished": true,
+     "speed": 100,
+     "off": 0.0,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ps2/",
+   "badge": "/images/2026/12/fissure/badges/ps2.svg",
+   "before": "dreamcast",
+   "after": "gba"
+  },
+  {
+   "key": "gba",
+   "title": "Game Boy Advance",
+   "year": 2001,
+   "kind": "hand",
+   "machine": "ARM7 at 16.8 MHz, 32 KB fast and 256 KB slow memory",
+   "picture": "240x150, 16 colours",
+   "run": "mGBA, or a flash cartridge.",
+   "buttons": "A or R acts, B or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gba.gba",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gba.gba",
+     "label": "Cartridge (.gba)",
+     "size": "2.1 MB",
+     "sha256": "6686dc519d44c937215fdf42a15409259a4019004d2b53e4cd64f380a53dae85"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "mGBA",
+     "finished": true,
+     "speed": 100,
+     "off": 1.05,
+     "sound": 0.98,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=gba"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/gba/",
+   "badge": "/images/2026/12/fissure/badges/gba.svg",
+   "before": "ps2",
+   "after": "gamecube"
+  },
+  {
+   "key": "gamecube",
+   "title": "GameCube",
+   "year": 2001,
+   "kind": "home",
+   "machine": "PowerPC at 485 MHz, 24 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "Dolphin, or a homebrew loader such as Swiss.",
+   "buttons": "A acts, B or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gamecube.dol",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gamecube.dol",
+     "label": "Program (.dol)",
+     "size": "1.9 MB",
+     "sha256": "6d6ca0b1e1e335ca53998a90b95395509ebe01dcf740cf1f9cc9cd3c42ea81dd"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Dolphin",
+     "finished": true,
+     "speed": 100,
+     "off": 0.03,
+     "sound": 0.92,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "gamecube-wii",
+   "url": "/beyond-the-fissure/on/gamecube-wii/#gamecube",
+   "badge": "/images/2026/12/fissure/badges/gamecube.svg",
+   "before": "gba",
+   "after": "xbox"
+  },
+  {
+   "key": "xbox",
+   "title": "Xbox",
+   "year": 2001,
+   "kind": "home",
+   "machine": "Pentium III at 733 MHz, 64 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A disc image for a console that runs homebrew, or xemu with your own console's BIOS (xemu will most likely be silent).",
+   "buttons": "A acts, up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-xbox.iso",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-xbox.iso",
+     "label": "Disc image (.iso)",
+     "size": "1.9 MB",
+     "sha256": "7e9c37522751b6045e86e82b060155978cc48e2f9a891f3c043a3923f5e7546b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "xemu",
+     "finished": true,
+     "speed": 97,
+     "off": 0.05,
+     "sound": 0.79,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/xbox/",
+   "badge": "/images/2026/12/fissure/badges/xbox.svg",
+   "before": "gamecube",
+   "after": "ds"
+  },
+  {
+   "key": "ds",
+   "title": "Nintendo DS",
+   "year": 2004,
+   "kind": "hand",
+   "machine": "ARM9 at 67 MHz and ARM7 at 33 MHz, 4 MB of memory",
+   "picture": "256x192, 16 colours",
+   "run": "DeSmuME, or a flash cartridge.",
+   "buttons": "A acts, B or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ds.nds",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ds.nds",
+     "label": "Cartridge (.nds)",
+     "size": "1.0 MB",
+     "sha256": "74bb1f0e7771ee27c23daa4fa1f71800c6dd0f2d867d199397fccce370d28f12"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ds-source.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ds-source.zip",
+     "label": "Source code of its engine (GPL)",
+     "size": "0.2 MB",
+     "sha256": "3ee98b0d75fedda4fb11e5605a41dedde97079edab3994c207f9bfbe016d068d"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "DeSmuME",
+     "finished": true,
+     "speed": 94,
+     "off": 2.24,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "94%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ds/",
+   "badge": "/images/2026/12/fissure/badges/ds.svg",
+   "before": "xbox",
+   "after": "psp"
+  },
+  {
+   "key": "psp",
+   "title": "PSP",
+   "year": 2004,
+   "kind": "hand",
+   "machine": "MIPS at 333 MHz, 32 MB of memory",
+   "picture": "435x272, from 320x200",
+   "run": "PPSSPP. On a PSP that runs homebrew, rename it to EBOOT.PBP and put it in a folder of its own under PSP/GAME.",
+   "buttons": "Cross acts, Circle or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-psp.PBP",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-psp.PBP",
+     "label": "Program (.PBP)",
+     "size": "2.4 MB",
+     "sha256": "fa42f08d2fb0218d957443aeb667a9a756ecc7c7e338ff10b81816775004d87a"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PPSSPP",
+     "finished": true,
+     "speed": 100,
+     "off": 0.24,
+     "sound": 0.99,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/psp/",
+   "badge": "/images/2026/12/fissure/badges/psp.svg",
+   "before": "ds",
+   "after": "wii"
+  },
+  {
+   "key": "wii",
+   "title": "Wii",
+   "year": 2006,
+   "kind": "home",
+   "machine": "PowerPC at 729 MHz, 88 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "Dolphin. For the Homebrew Channel, name it boot.dol and put it in a folder of its own under apps.",
+   "buttons": "Hold the remote sideways: 1 acts, 2 or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-wii.dol",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wii.dol",
+     "label": "Program (.dol)",
+     "size": "2.1 MB",
+     "sha256": "3504cfdfca7fc1227afd565f13a26ba180b53dd825528f163d53c1da97f77c9b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Dolphin",
+     "finished": true,
+     "speed": 100,
+     "off": 0.14,
+     "sound": 0.91,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "gamecube-wii",
+   "url": "/beyond-the-fissure/on/gamecube-wii/#wii",
+   "badge": "/images/2026/12/fissure/badges/wii.svg",
+   "before": "psp",
+   "after": "android"
+  },
+  {
+   "key": "android",
+   "title": "Android",
+   "year": 2008,
+   "kind": "hand",
+   "machine": "Any phone, tablet or TV box with Android 7 or later",
+   "picture": "320x200, scaled up",
+   "run": "Open the .apk on the phone and allow the installation; it is not from the Play store, so it will ask. It needs no permissions.",
+   "buttons": "On the glass: steer with the left thumb, JUMP and ACT on the right. With a controller: A or X acts, B, Y or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-android.apk",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-android.apk",
+     "label": "App (.apk)",
+     "size": "2.9 MB",
+     "sha256": "8d6c0dda5489e108f5fe942f47a619c2f56a7a0f93ca55f43a617e83372426c0"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "a virtual phone with Android 16",
+     "finished": true,
+     "speed": 100,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/android/",
+   "badge": "/images/2026/12/fissure/badges/android.svg",
+   "before": "wii",
+   "after": "3ds"
+  },
+  {
+   "key": "3ds",
+   "title": "Nintendo 3DS",
+   "year": 2011,
+   "kind": "hand",
+   "machine": "ARM11 at 268 MHz, 128 MB of memory",
+   "picture": "320x200 on the upper screen",
+   "run": "Azahar, or the Homebrew Launcher. On a console the sound needs the DSP firmware dumped from it.",
+   "buttons": "A acts, up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-3ds.3dsx",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-3ds.3dsx",
+     "label": "Program (.3dsx)",
+     "size": "0.8 MB",
+     "sha256": "009d41a77091715a09400df7bc21ba1a8ce4609ac8e6fdef091ecfc0f35b2ee0"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Azahar",
+     "finished": true,
+     "speed": 100,
+     "off": 0.0,
+     "sound": 0.98,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/3ds/",
+   "badge": "/images/2026/12/fissure/badges/3ds.svg",
+   "before": "android",
+   "after": "vita"
+  },
+  {
+   "key": "vita",
+   "title": "PS Vita",
+   "year": 2011,
+   "kind": "hand",
+   "machine": "four ARM Cortex-A9 cores, 512 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A .vpk for a Vita that runs homebrew; install it with VitaShell.",
+   "buttons": "Cross should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-vita.vpk",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-vita.vpk",
+     "label": "Program (.vpk)",
+     "size": "1.5 MB",
+     "sha256": "3047c8f20c1d8f94ab56dff0fa440aec88739c1688acae54c1c17afe4099d828"
+    }
+   ],
+   "checks": [],
+   "state": "untested",
+   "held": "",
+   "speed": "not measured",
+   "play": [],
+   "group": "first-start",
+   "url": "/beyond-the-fissure/on/first-start/#vita",
+   "badge": "/images/2026/12/fissure/badges/vita.svg",
+   "before": "3ds",
+   "after": "wiiu"
+  },
+  {
+   "key": "wiiu",
+   "title": "Wii U",
+   "year": 2012,
+   "kind": "home",
+   "machine": "three PowerPC cores at 1.24 GHz, 2 GB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A .wuhb for the Aroma homebrew environment.",
+   "buttons": "A should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-wiiu.wuhb",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wiiu.wuhb",
+     "label": "Program (.wuhb)",
+     "size": "1.0 MB",
+     "sha256": "680db91ad58f503f278e6a422b338b01e49657c8377923f3d8b35aca7a1fa59d"
+    }
+   ],
+   "checks": [],
+   "state": "untested",
+   "held": "",
+   "speed": "not measured",
+   "play": [],
+   "group": "first-start",
+   "url": "/beyond-the-fissure/on/first-start/#wiiu",
+   "badge": "/images/2026/12/fissure/badges/wiiu.svg",
+   "before": "vita",
+   "after": "ouya"
+  },
+  {
+   "key": "ouya",
+   "title": "OUYA",
+   "year": 2013,
+   "kind": "home",
+   "machine": "Tegra 3 at 1.7 GHz, 1 GB of memory, Android 4.1",
+   "picture": "320x200, scaled up",
+   "run": "Install the .apk with adb, or open it from a USB stick with a file manager.",
+   "buttons": "O or U acts, A, Y or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ouya.apk",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ouya.apk",
+     "label": "App (.apk)",
+     "size": "1.1 MB",
+     "sha256": "78f67d20dcc0601c9e608b3df01943ce9324ccef516c5116f4def968f14d113f"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "a virtual machine with Android 4.1 (a copy built for its processor)",
+     "finished": true,
+     "speed": 100,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ouya/",
+   "badge": "/images/2026/12/fissure/badges/ouya.svg",
+   "before": "wiiu",
+   "after": "pico8"
+  },
+  {
+   "key": "pico8",
+   "title": "PICO-8",
+   "year": 2015,
+   "kind": "fantasy",
+   "machine": "a console that never was: 128x128, 2 MB, a limit on what it does in a second",
+   "picture": "128x80, 16 of 32 colours",
+   "run": "Unzip into one folder and load fissure.p8. The other files are its data.",
+   "buttons": "X acts, O or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-pico8.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-pico8.zip",
+     "label": "9 cartridges (.zip)",
+     "size": "0.1 MB",
+     "sha256": "a65de7e0d0678a7ae1a75ecd8aae6cfce58c28bc647d373ece0f6da69d3cecde"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PICO-8",
+     "finished": true,
+     "speed": 99,
+     "off": 2.99,
+     "sound": 0.84,
+     "buttons": null
+    },
+    {
+     "file": "",
+     "emulator": "Chromium",
+     "finished": null,
+     "speed": null,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "99%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/pico8/"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/pico8/",
+   "badge": "/images/2026/12/fissure/badges/pico8.svg",
+   "before": "ouya",
+   "after": "switch"
+  },
+  {
+   "key": "switch",
+   "title": "Nintendo Switch",
+   "year": 2017,
+   "kind": "hand",
+   "machine": "NVIDIA Tegra X1, 4 GB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A .nro for the Homebrew Launcher.",
+   "buttons": "A should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-switch.nro",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-switch.nro",
+     "label": "Program (.nro)",
+     "size": "7.5 MB",
+     "sha256": "df31ef41b5d5ec662626968dfdea55dd77a48baa2bbccf48a00e373d9dfd73f9"
+    }
+   ],
+   "checks": [],
+   "state": "untested",
+   "held": "",
+   "speed": "not measured",
+   "play": [],
+   "group": "first-start",
+   "url": "/beyond-the-fissure/on/first-start/#switch",
+   "badge": "/images/2026/12/fissure/badges/switch.svg",
+   "before": "pico8",
+   "after": "chgame"
+  },
+  {
+   "key": "chgame",
+   "title": "CHGame",
+   "year": null,
+   "kind": "hand",
+   "machine": "CH32X035 (RISC-V) at 48 MHz, 20 KB of memory",
+   "picture": "128x80, 16 colours",
+   "run": "Load the .chgame on the handheld or in the CHGame emulator.",
+   "buttons": "A runs, shoots and carries on; up or B jumps; Select restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-chgame.chgame",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-chgame.chgame",
+     "label": "Program (.chgame)",
+     "size": "0.1 MB",
+     "sha256": "016ac66c1f76960454d6008d94981ff0d2ea51d1246e51f9081cacffc96660fe"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "the CHGame emulator",
+     "finished": true,
+     "speed": 100,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [
+    {
+     "label": "Play in the CHGame Uber Console",
+     "url": "https://myforge-apps.duckdns.org/app/chgame/"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/chgame/",
+   "badge": "/images/2026/12/fissure/badges/chgame.svg",
+   "before": "switch",
+   "after": "nes"
+  }
+ ],
+ "by": {
+  "nes": {
+   "key": "nes",
+   "title": "NES",
+   "year": 1983,
+   "kind": "home",
+   "machine": "6502 at 1.79 MHz, 2 KB of memory",
+   "picture": "160x96, up to 13 colours",
+   "run": "Any emulator that knows the MMC5 mapper (Mesen is the one we test in), or a flash cartridge with MMC5.",
+   "buttons": "A runs, shoots and carries on; up jumps; Start skips the prologue; Select restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-nes.nes",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-nes.nes",
+     "label": "Cartridge (.nes)",
+     "size": "0.5 MB",
+     "sha256": "78167c2814c4d93da9a6a8b4cf883d38938782192f5ab2f6024f57fc9840294e"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "agnes",
+     "finished": true,
+     "speed": "40 to 65",
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "40 to 65%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/nes/",
+   "badge": "/images/2026/12/fissure/badges/nes.svg",
+   "before": "chgame",
+   "after": "amiga500"
+  },
+  "amiga500": {
+   "key": "amiga500",
+   "title": "Amiga 500",
+   "year": 1987,
+   "kind": "home",
+   "machine": "68000 at 7.1 MHz, 1 MB of memory, floppy disks",
+   "picture": "320x200, 16 of 4096 colours",
+   "run": "Unzip it and put the disk in the first drive of an Amiga 500 with 1 MB of memory (512 KB and the usual expansion), in FS-UAE, WinUAE or another emulator, or write it to a floppy. It starts by itself.",
+   "buttons": "Joystick in the second port: fire acts, up or a second button jumps. Or the cursor keys and space",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-amiga500.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga500.zip",
+     "label": "Floppy disk (.adf)",
+     "size": "0.5 MB",
+     "sha256": "c0cd857b9be864f1b753a6a155f6b71a77ff8f8ba258e62fe330c331e855cbe3"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PUAE",
+     "finished": true,
+     "speed": 88,
+     "off": 0.67,
+     "sound": 0.8,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "88%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/amiga500/",
+   "badge": "/images/2026/12/fissure/badges/amiga500.svg",
+   "before": "nes",
+   "after": "megadrive"
+  },
+  "megadrive": {
+   "key": "megadrive",
+   "title": "Mega Drive",
+   "year": 1988,
+   "kind": "home",
+   "machine": "68000 at 7.7 MHz, 64 KB of memory",
+   "picture": "208x160, 16 of 512 colours",
+   "run": "Any Mega Drive or Genesis emulator, or a flash cartridge. If yours wants a file called .md or .bin, rename it.",
+   "buttons": "A or B acts, C or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-megadrive.gen",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-megadrive.gen",
+     "label": "Cartridge (.gen)",
+     "size": "4.2 MB",
+     "sha256": "f54e81cb5d566aac210ebe673e383bbc4a692d827110e63feb5dfaa3f2d523d3"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PicoDrive",
+     "finished": true,
+     "speed": 99,
+     "off": 2.48,
+     "sound": 0.93,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "Genesis Plus GX",
+     "finished": true,
+     "speed": 99,
+     "off": 2.75,
+     "sound": 0.91,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "99%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=megadrive"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/megadrive/",
+   "badge": "/images/2026/12/fissure/badges/megadrive.svg",
+   "before": "amiga500",
+   "after": "snes"
+  },
+  "snes": {
+   "key": "snes",
+   "title": "Super Nintendo",
+   "year": 1990,
+   "kind": "home",
+   "machine": "65816 at up to 3.58 MHz, 128 KB of memory",
+   "picture": "224x160, 16 colours",
+   "run": "Snes9x or bsnes. The first file wants a cartridge with an SA-1 chip; the plain one runs on any flash cartridge that takes 4 MB.",
+   "buttons": "B or Y acts, A, X or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-snes.sfc",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes.sfc",
+     "label": "Cartridge with SA-1 (.sfc)",
+     "size": "4.2 MB",
+     "sha256": "845031f5ea981ac26768149d7c16cb715e933a43f42d5da24eafe74f71a2c7a1"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
+     "label": "Plain cartridge (.sfc)",
+     "size": "4.2 MB",
+     "sha256": "4a4b8ac19feb5d17178d6c7d36dba7ac96b532547286a7ac839b1f5e7f8046fe"
+    }
+   ],
+   "checks": [
+    {
+     "file": "SA-1",
+     "emulator": "Snes9x",
+     "finished": true,
+     "speed": 98,
+     "off": 1.52,
+     "sound": 0.9,
+     "buttons": true
+    },
+    {
+     "file": "SA-1",
+     "emulator": "bsnes",
+     "finished": true,
+     "speed": 97,
+     "off": 2.05,
+     "sound": 0.88,
+     "buttons": true
+    },
+    {
+     "file": "plain",
+     "emulator": "Snes9x",
+     "finished": true,
+     "speed": 97,
+     "off": 1.73,
+     "sound": 0.86,
+     "buttons": true
+    },
+    {
+     "file": "plain",
+     "emulator": "bsnes",
+     "finished": true,
+     "speed": 97,
+     "off": 2.37,
+     "sound": 0.89,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97 to 98%",
+   "play": [
+    {
+     "label": "Play online (SA-1)",
+     "url": "/beyond-the-fissure/emulator/?on=snes"
+    },
+    {
+     "label": "Play online (plain)",
+     "url": "/beyond-the-fissure/emulator/?on=snes-plain"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/snes/",
+   "badge": "/images/2026/12/fissure/badges/snes.svg",
+   "before": "megadrive",
+   "after": "amiga"
+  },
+  "amiga": {
+   "key": "amiga",
+   "title": "Amiga 1200",
+   "year": 1992,
+   "kind": "home",
+   "machine": "68020 at 14 MHz, 2 MB of memory",
+   "picture": "320x200, 16 of 4096 colours",
+   "run": "A hard disk image (.hdf) that starts by itself. In FS-UAE or WinUAE choose an Amiga 1200 and add it as a hard drive.",
+   "buttons": "Joystick in the second port: fire acts, up or a second button jumps. Or the cursor keys and space. Esc leaves",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-amiga.hdf",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga.hdf",
+     "label": "Hard disk image (.hdf)",
+     "size": "8.4 MB",
+     "sha256": "74b9223551bca4ee0ff4330f9bd8ad95119a1b268df7bd8585756c6a1e409b85"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PUAE",
+     "finished": true,
+     "speed": 96,
+     "off": 0.17,
+     "sound": 0.82,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "96%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/amiga/",
+   "badge": "/images/2026/12/fissure/badges/amiga.svg",
+   "before": "snes",
+   "after": "3do"
+  },
+  "3do": {
+   "key": "3do",
+   "title": "3DO",
+   "year": 1993,
+   "kind": "home",
+   "machine": "ARM60 at 12.5 MHz with a graphics and a sound chip, 3 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "There is no download yet: see below.",
+   "buttons": "A or C acts, B or up jumps, Start pauses",
+   "files": [],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Opera",
+     "finished": true,
+     "speed": 97,
+     "off": 0.47,
+     "sound": 0.96,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "There is no download yet. The disc has 3DO's own system files on it, and nobody has been found who can give a licence for them.",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/3do/",
+   "badge": "/images/2026/12/fissure/badges/3do.svg",
+   "before": "amiga",
+   "after": "jaguar"
+  },
+  "jaguar": {
+   "key": "jaguar",
+   "title": "Atari Jaguar",
+   "year": 1993,
+   "kind": "home",
+   "machine": "68000 at 13.3 MHz with two chips of Atari's own, 2 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Virtual Jaguar or BigPEmu, or a flash cartridge.",
+   "buttons": "A or B acts, C or up jumps, Pause pauses, Option restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-jaguar.j64",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-jaguar.j64",
+     "label": "Cartridge (.j64)",
+     "size": "2.1 MB",
+     "sha256": "91855ee93a448e8ff41390791025e9d3b7a0b2c7e4513d995e0bb5308a4b6f06"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Virtual Jaguar",
+     "finished": true,
+     "speed": 97,
+     "off": 0.17,
+     "sound": 0.87,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/jaguar/",
+   "badge": "/images/2026/12/fissure/badges/jaguar.svg",
+   "before": "3do",
+   "after": "ps1"
+  },
+  "ps1": {
+   "key": "ps1",
+   "title": "PlayStation",
+   "year": 1994,
+   "kind": "home",
+   "machine": "R3000A at 33.9 MHz, 2 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Unzip, keep the two files together, and open the .cue in DuckStation, PCSX-ReARMed or another emulator.",
+   "buttons": "Cross acts, Circle or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ps1.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps1.zip",
+     "label": "Disc (.bin and .cue)",
+     "size": "0.5 MB",
+     "sha256": "5d3fbfdef08beaa3a5b4bf99d71b4862242721a6aaa69458afe4a48423dee9ab"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PCSX-ReARMed",
+     "finished": true,
+     "speed": 94,
+     "off": 0.15,
+     "sound": 0.94,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "SwanStation",
+     "finished": true,
+     "speed": 97,
+     "off": 0.15,
+     "sound": 0.92,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "94 to 97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ps1/",
+   "badge": "/images/2026/12/fissure/badges/ps1.svg",
+   "before": "jaguar",
+   "after": "32x"
+  },
+  "32x": {
+   "key": "32x",
+   "title": "Sega 32X",
+   "year": 1994,
+   "kind": "home",
+   "machine": "two SH-2s at 23 MHz, 256 KB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "PicoDrive or another emulator that knows the 32X. On hardware it needs a Mega Drive with the 32X on top.",
+   "buttons": "B acts, C or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-32x.32x",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-32x.32x",
+     "label": "Cartridge (.32x)",
+     "size": "4.2 MB",
+     "sha256": "d70ed4e8c2226a9a3e2729261bbd7d520f832e059ec29fb5f674c428192431ba"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PicoDrive",
+     "finished": true,
+     "speed": 99,
+     "off": 0.18,
+     "sound": 0.95,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "99%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/32x/",
+   "badge": "/images/2026/12/fissure/badges/32x.svg",
+   "before": "ps1",
+   "after": "saturn"
+  },
+  "saturn": {
+   "key": "saturn",
+   "title": "Sega Saturn",
+   "year": 1994,
+   "kind": "home",
+   "machine": "two SH-2s at 28.6 MHz, 2 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Unzip, keep the two files together, and open the .cue.",
+   "buttons": "A or B acts, C or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-saturn.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-saturn.zip",
+     "label": "Disc (.iso and .cue)",
+     "size": "1.2 MB",
+     "sha256": "509a6e3151c837f18ac7f44e199ab8ff8a370b1029c4f574a52224dd5318f94b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Yabause",
+     "finished": true,
+     "speed": 97,
+     "off": 0.17,
+     "sound": 0.95,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/saturn/",
+   "badge": "/images/2026/12/fissure/badges/saturn.svg",
+   "before": "32x",
+   "after": "n64"
+  },
+  "n64": {
+   "key": "n64",
+   "title": "Nintendo 64",
+   "year": 1996,
+   "kind": "home",
+   "machine": "R4300 at 93.75 MHz, 4 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "ParaLLEl N64 or gopher64, or a flash cartridge.",
+   "buttons": "The B button acts, up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-n64.z64",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-n64.z64",
+     "label": "Cartridge (.z64)",
+     "size": "1.1 MB",
+     "sha256": "f9adcea3fe8a6fc29bda24dfa2ec38e4ca09bd0aa0b22fb62c242a0483e610b5"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "ParaLLEl N64",
+     "finished": true,
+     "speed": 103,
+     "off": 1.88,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "103%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/n64/",
+   "badge": "/images/2026/12/fissure/badges/n64.svg",
+   "before": "saturn",
+   "after": "dreamcast"
+  },
+  "dreamcast": {
+   "key": "dreamcast",
+   "title": "Dreamcast",
+   "year": 1998,
+   "kind": "home",
+   "machine": "SH-4 at 200 MHz, 16 MB of memory",
+   "picture": "320x200, 16 colours",
+   "run": "Flycast, or a recorded CD on a console that can read one. It starts by itself.",
+   "buttons": "A or X acts, B, Y or up jumps, the left trigger or Start restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dreamcast.cdi",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dreamcast.cdi",
+     "label": "Disc image (.cdi)",
+     "size": "2.9 MB",
+     "sha256": "b3908601ef98a0bb6557942c5d9a73ca6f4979c191905b480e167589c4eba178"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Flycast",
+     "finished": true,
+     "speed": 100,
+     "off": 0.0,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/dreamcast/",
+   "badge": "/images/2026/12/fissure/badges/dreamcast.svg",
+   "before": "n64",
+   "after": "ps2"
+  },
+  "ps2": {
+   "key": "ps2",
+   "title": "PlayStation 2",
+   "year": 2000,
+   "kind": "home",
+   "machine": "Emotion Engine at 294.9 MHz, 32 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "An .elf for a homebrew launcher such as uLaunchELF, or PCSX2 with your own console's BIOS.",
+   "buttons": "Cross should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ps2.elf",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps2.elf",
+     "label": "Program (.elf)",
+     "size": "0.7 MB",
+     "sha256": "cddb514bf80c3103d381e0f9baa83ff77c6234fef3217b0565e29e44b59a071b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PCSX2",
+     "finished": true,
+     "speed": 100,
+     "off": 0.0,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ps2/",
+   "badge": "/images/2026/12/fissure/badges/ps2.svg",
+   "before": "dreamcast",
+   "after": "gba"
+  },
+  "gba": {
+   "key": "gba",
+   "title": "Game Boy Advance",
+   "year": 2001,
+   "kind": "hand",
+   "machine": "ARM7 at 16.8 MHz, 32 KB fast and 256 KB slow memory",
+   "picture": "240x150, 16 colours",
+   "run": "mGBA, or a flash cartridge.",
+   "buttons": "A or R acts, B or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gba.gba",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gba.gba",
+     "label": "Cartridge (.gba)",
+     "size": "2.1 MB",
+     "sha256": "6686dc519d44c937215fdf42a15409259a4019004d2b53e4cd64f380a53dae85"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "mGBA",
+     "finished": true,
+     "speed": 100,
+     "off": 1.05,
+     "sound": 0.98,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=gba"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/gba/",
+   "badge": "/images/2026/12/fissure/badges/gba.svg",
+   "before": "ps2",
+   "after": "gamecube"
+  },
+  "gamecube": {
+   "key": "gamecube",
+   "title": "GameCube",
+   "year": 2001,
+   "kind": "home",
+   "machine": "PowerPC at 485 MHz, 24 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "Dolphin, or a homebrew loader such as Swiss.",
+   "buttons": "A acts, B or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gamecube.dol",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gamecube.dol",
+     "label": "Program (.dol)",
+     "size": "1.9 MB",
+     "sha256": "6d6ca0b1e1e335ca53998a90b95395509ebe01dcf740cf1f9cc9cd3c42ea81dd"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Dolphin",
+     "finished": true,
+     "speed": 100,
+     "off": 0.03,
+     "sound": 0.92,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "gamecube-wii",
+   "url": "/beyond-the-fissure/on/gamecube-wii/#gamecube",
+   "badge": "/images/2026/12/fissure/badges/gamecube.svg",
+   "before": "gba",
+   "after": "xbox"
+  },
+  "xbox": {
+   "key": "xbox",
+   "title": "Xbox",
+   "year": 2001,
+   "kind": "home",
+   "machine": "Pentium III at 733 MHz, 64 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A disc image for a console that runs homebrew, or xemu with your own console's BIOS (xemu will most likely be silent).",
+   "buttons": "A acts, up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-xbox.iso",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-xbox.iso",
+     "label": "Disc image (.iso)",
+     "size": "1.9 MB",
+     "sha256": "7e9c37522751b6045e86e82b060155978cc48e2f9a891f3c043a3923f5e7546b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "xemu",
+     "finished": true,
+     "speed": 97,
+     "off": 0.05,
+     "sound": 0.79,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "97%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/xbox/",
+   "badge": "/images/2026/12/fissure/badges/xbox.svg",
+   "before": "gamecube",
+   "after": "ds"
+  },
+  "ds": {
+   "key": "ds",
+   "title": "Nintendo DS",
+   "year": 2004,
+   "kind": "hand",
+   "machine": "ARM9 at 67 MHz and ARM7 at 33 MHz, 4 MB of memory",
+   "picture": "256x192, 16 colours",
+   "run": "DeSmuME, or a flash cartridge.",
+   "buttons": "A acts, B or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ds.nds",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ds.nds",
+     "label": "Cartridge (.nds)",
+     "size": "1.0 MB",
+     "sha256": "74bb1f0e7771ee27c23daa4fa1f71800c6dd0f2d867d199397fccce370d28f12"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ds-source.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ds-source.zip",
+     "label": "Source code of its engine (GPL)",
+     "size": "0.2 MB",
+     "sha256": "3ee98b0d75fedda4fb11e5605a41dedde97079edab3994c207f9bfbe016d068d"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "DeSmuME",
+     "finished": true,
+     "speed": 94,
+     "off": 2.24,
+     "sound": 0.97,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "94%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ds/",
+   "badge": "/images/2026/12/fissure/badges/ds.svg",
+   "before": "xbox",
+   "after": "psp"
+  },
+  "psp": {
+   "key": "psp",
+   "title": "PSP",
+   "year": 2004,
+   "kind": "hand",
+   "machine": "MIPS at 333 MHz, 32 MB of memory",
+   "picture": "435x272, from 320x200",
+   "run": "PPSSPP. On a PSP that runs homebrew, rename it to EBOOT.PBP and put it in a folder of its own under PSP/GAME.",
+   "buttons": "Cross acts, Circle or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-psp.PBP",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-psp.PBP",
+     "label": "Program (.PBP)",
+     "size": "2.4 MB",
+     "sha256": "fa42f08d2fb0218d957443aeb667a9a756ecc7c7e338ff10b81816775004d87a"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PPSSPP",
+     "finished": true,
+     "speed": 100,
+     "off": 0.24,
+     "sound": 0.99,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/psp/",
+   "badge": "/images/2026/12/fissure/badges/psp.svg",
+   "before": "ds",
+   "after": "wii"
+  },
+  "wii": {
+   "key": "wii",
+   "title": "Wii",
+   "year": 2006,
+   "kind": "home",
+   "machine": "PowerPC at 729 MHz, 88 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "Dolphin. For the Homebrew Channel, name it boot.dol and put it in a folder of its own under apps.",
+   "buttons": "Hold the remote sideways: 1 acts, 2 or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-wii.dol",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wii.dol",
+     "label": "Program (.dol)",
+     "size": "2.1 MB",
+     "sha256": "3504cfdfca7fc1227afd565f13a26ba180b53dd825528f163d53c1da97f77c9b"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Dolphin",
+     "finished": true,
+     "speed": 100,
+     "off": 0.14,
+     "sound": 0.91,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "gamecube-wii",
+   "url": "/beyond-the-fissure/on/gamecube-wii/#wii",
+   "badge": "/images/2026/12/fissure/badges/wii.svg",
+   "before": "psp",
+   "after": "android"
+  },
+  "android": {
+   "key": "android",
+   "title": "Android",
+   "year": 2008,
+   "kind": "hand",
+   "machine": "Any phone, tablet or TV box with Android 7 or later",
+   "picture": "320x200, scaled up",
+   "run": "Open the .apk on the phone and allow the installation; it is not from the Play store, so it will ask. It needs no permissions.",
+   "buttons": "On the glass: steer with the left thumb, JUMP and ACT on the right. With a controller: A or X acts, B, Y or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-android.apk",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-android.apk",
+     "label": "App (.apk)",
+     "size": "2.9 MB",
+     "sha256": "8d6c0dda5489e108f5fe942f47a619c2f56a7a0f93ca55f43a617e83372426c0"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "a virtual phone with Android 16",
+     "finished": true,
+     "speed": 100,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/android/",
+   "badge": "/images/2026/12/fissure/badges/android.svg",
+   "before": "wii",
+   "after": "3ds"
+  },
+  "3ds": {
+   "key": "3ds",
+   "title": "Nintendo 3DS",
+   "year": 2011,
+   "kind": "hand",
+   "machine": "ARM11 at 268 MHz, 128 MB of memory",
+   "picture": "320x200 on the upper screen",
+   "run": "Azahar, or the Homebrew Launcher. On a console the sound needs the DSP firmware dumped from it.",
+   "buttons": "A acts, up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-3ds.3dsx",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-3ds.3dsx",
+     "label": "Program (.3dsx)",
+     "size": "0.8 MB",
+     "sha256": "009d41a77091715a09400df7bc21ba1a8ce4609ac8e6fdef091ecfc0f35b2ee0"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Azahar",
+     "finished": true,
+     "speed": 100,
+     "off": 0.0,
+     "sound": 0.98,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/3ds/",
+   "badge": "/images/2026/12/fissure/badges/3ds.svg",
+   "before": "android",
+   "after": "vita"
+  },
+  "vita": {
+   "key": "vita",
+   "title": "PS Vita",
+   "year": 2011,
+   "kind": "hand",
+   "machine": "four ARM Cortex-A9 cores, 512 MB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A .vpk for a Vita that runs homebrew; install it with VitaShell.",
+   "buttons": "Cross should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-vita.vpk",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-vita.vpk",
+     "label": "Program (.vpk)",
+     "size": "1.5 MB",
+     "sha256": "3047c8f20c1d8f94ab56dff0fa440aec88739c1688acae54c1c17afe4099d828"
+    }
+   ],
+   "checks": [],
+   "state": "untested",
+   "held": "",
+   "speed": "not measured",
+   "play": [],
+   "group": "first-start",
+   "url": "/beyond-the-fissure/on/first-start/#vita",
+   "badge": "/images/2026/12/fissure/badges/vita.svg",
+   "before": "3ds",
+   "after": "wiiu"
+  },
+  "wiiu": {
+   "key": "wiiu",
+   "title": "Wii U",
+   "year": 2012,
+   "kind": "home",
+   "machine": "three PowerPC cores at 1.24 GHz, 2 GB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A .wuhb for the Aroma homebrew environment.",
+   "buttons": "A should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-wiiu.wuhb",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wiiu.wuhb",
+     "label": "Program (.wuhb)",
+     "size": "1.0 MB",
+     "sha256": "680db91ad58f503f278e6a422b338b01e49657c8377923f3d8b35aca7a1fa59d"
+    }
+   ],
+   "checks": [],
+   "state": "untested",
+   "held": "",
+   "speed": "not measured",
+   "play": [],
+   "group": "first-start",
+   "url": "/beyond-the-fissure/on/first-start/#wiiu",
+   "badge": "/images/2026/12/fissure/badges/wiiu.svg",
+   "before": "vita",
+   "after": "ouya"
+  },
+  "ouya": {
+   "key": "ouya",
+   "title": "OUYA",
+   "year": 2013,
+   "kind": "home",
+   "machine": "Tegra 3 at 1.7 GHz, 1 GB of memory, Android 4.1",
+   "picture": "320x200, scaled up",
+   "run": "Install the .apk with adb, or open it from a USB stick with a file manager.",
+   "buttons": "O or U acts, A, Y or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-ouya.apk",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ouya.apk",
+     "label": "App (.apk)",
+     "size": "1.1 MB",
+     "sha256": "78f67d20dcc0601c9e608b3df01943ce9324ccef516c5116f4def968f14d113f"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "a virtual machine with Android 4.1 (a copy built for its processor)",
+     "finished": true,
+     "speed": 100,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/ouya/",
+   "badge": "/images/2026/12/fissure/badges/ouya.svg",
+   "before": "wiiu",
+   "after": "pico8"
+  },
+  "pico8": {
+   "key": "pico8",
+   "title": "PICO-8",
+   "year": 2015,
+   "kind": "fantasy",
+   "machine": "a console that never was: 128x128, 2 MB, a limit on what it does in a second",
+   "picture": "128x80, 16 of 32 colours",
+   "run": "Unzip into one folder and load fissure.p8. The other files are its data.",
+   "buttons": "X acts, O or up jumps",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-pico8.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-pico8.zip",
+     "label": "9 cartridges (.zip)",
+     "size": "0.1 MB",
+     "sha256": "a65de7e0d0678a7ae1a75ecd8aae6cfce58c28bc647d373ece0f6da69d3cecde"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "PICO-8",
+     "finished": true,
+     "speed": 99,
+     "off": 2.99,
+     "sound": 0.84,
+     "buttons": null
+    },
+    {
+     "file": "",
+     "emulator": "Chromium",
+     "finished": null,
+     "speed": null,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "99%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/pico8/"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/pico8/",
+   "badge": "/images/2026/12/fissure/badges/pico8.svg",
+   "before": "ouya",
+   "after": "switch"
+  },
+  "switch": {
+   "key": "switch",
+   "title": "Nintendo Switch",
+   "year": 2017,
+   "kind": "hand",
+   "machine": "NVIDIA Tegra X1, 4 GB of memory",
+   "picture": "320x200, scaled up",
+   "run": "A .nro for the Homebrew Launcher.",
+   "buttons": "A should act, up should jump",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-switch.nro",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-switch.nro",
+     "label": "Program (.nro)",
+     "size": "7.5 MB",
+     "sha256": "df31ef41b5d5ec662626968dfdea55dd77a48baa2bbccf48a00e373d9dfd73f9"
+    }
+   ],
+   "checks": [],
+   "state": "untested",
+   "held": "",
+   "speed": "not measured",
+   "play": [],
+   "group": "first-start",
+   "url": "/beyond-the-fissure/on/first-start/#switch",
+   "badge": "/images/2026/12/fissure/badges/switch.svg",
+   "before": "pico8",
+   "after": "chgame"
+  },
+  "chgame": {
+   "key": "chgame",
+   "title": "CHGame",
+   "year": null,
+   "kind": "hand",
+   "machine": "CH32X035 (RISC-V) at 48 MHz, 20 KB of memory",
+   "picture": "128x80, 16 colours",
+   "run": "Load the .chgame on the handheld or in the CHGame emulator.",
+   "buttons": "A runs, shoots and carries on; up or B jumps; Select restarts the stage",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-chgame.chgame",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-chgame.chgame",
+     "label": "Program (.chgame)",
+     "size": "0.1 MB",
+     "sha256": "016ac66c1f76960454d6008d94981ff0d2ea51d1246e51f9081cacffc96660fe"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "the CHGame emulator",
+     "finished": true,
+     "speed": 100,
+     "off": null,
+     "sound": null,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [
+    {
+     "label": "Play in the CHGame Uber Console",
+     "url": "https://myforge-apps.duckdns.org/app/chgame/"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/chgame/",
+   "badge": "/images/2026/12/fissure/badges/chgame.svg",
+   "before": "switch",
+   "after": "nes"
+  }
+ },
+ "pc": [
+  {
+   "name": "beyond-the-fissure-demo-1.0.0-windows.exe",
+   "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-windows.exe",
+   "label": "Windows (.exe)",
+   "size": "2.5 MB",
+   "sha256": "2e21c8c3cac6ef81670c37bfd8490b93aa9b6a67182dd8a5f00578184f1d853e"
+  },
+  {
+   "name": "beyond-the-fissure-demo-1.0.0-linux",
+   "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-linux",
+   "label": "Linux",
+   "size": "2.9 MB",
+   "sha256": "f8f90d6d485033fda5dc49493651227e5dddc0999d1e1a889fc647907605f76b"
+  }
+ ],
+ "dos": [
+  {
+   "name": "beyond-the-fissure-demo-1.0.0-dos-data.zip",
+   "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dos-data.zip",
+   "label": "Data for the DOS demo's program",
+   "size": "0.4 MB",
+   "sha256": "43e6a53f544b24c67a3705ea3ea20742e80abec284234b85f8fcbf0836fea49a"
+  },
+  {
+   "name": "beyond-the-fissure-demo-1.0.0-engine-data.zip",
+   "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-engine-data.zip",
+   "label": "Data for rawgl and other engines",
+   "size": "0.4 MB",
+   "sha256": "043047aad5180f159f1540716825a55a152088939ca231026ff2610bb3c98b06"
+  }
+ ]
+}

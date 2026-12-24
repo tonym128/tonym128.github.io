@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Fissure</title>
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; height: 100%; background: #0c0a16; color: #c9c6d8; font: 16px/1.5 system-ui, sans-serif; overflow: hidden; }
+  main { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #gate { text-align: center; padding: 1rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 1rem; color: #ffeebb; }
+  #play { font: inherit; font-size: 1.3rem; padding: .9rem 2.4rem; border: 0; border-radius: 4px; background: #d2323c; color: #fff; cursor: pointer; }
+  :focus-visible { outline: 3px solid #ffeebb; outline-offset: 3px; }
+  a { color: #58e4ff; }
+  #canvas { display: block; width: min(100vw, 160vh) !important; height: min(100vh, 62.5vw) !important; image-rendering: pixelated; outline: none; }
+  #pad { position: fixed; inset: auto 0 0 0; display: none; justify-content: space-between; align-items: end; padding: 1rem; pointer-events: none; }
+  .touch #pad { display: flex; }
+  #pad div { display: grid; grid-template-columns: repeat(3, 3.6rem); gap: .3rem; }
+  #pad button { pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; height: 3.6rem; font-size: 1.3rem; border: 1px solid #ffffff55; border-radius: 8px; background: #17132aaa; color: #fff; }
+  #pad .act { height: 5.6rem; width: 5.6rem; border-radius: 50%; font-size: 1rem; background: #d2323caa; }
+</style>
+</head>
+<body>
+<main>
+  <div id="gate">
+    <h1>Beyond the Fissure</h1>
+    <p><button id="play">Play</button></p>
+    <p id="say" role="status">Arrows or WASD to move, up to jump, down to duck, Space to act, F for full screen, R to restart the stage.<br>This is the demo: the prologue and the first stage. It has sound.</p>
+    <p><a href="/beyond-the-fissure/play/">All the other versions</a></p>
+  </div>
+  <canvas id="canvas" width="960" height="600" tabindex="-1" hidden aria-label="The game"></canvas>
+</main>
+<nav id="pad" aria-label="Buttons" hidden>
+  <div><span></span><button data-k="ArrowUp" aria-label="Jump">&#9650;</button><span></span><button data-k="ArrowLeft" aria-label="Left">&#9664;</button><button data-k="ArrowDown" aria-label="Duck">&#9660;</button><button data-k="ArrowRight" aria-label="Right">&#9654;</button></div>
+  <button data-k="Space" class="act">Act</button>
+</nav>
+<script>
+const $ = (id) => document.getElementById(id);
+const CODE = { ArrowUp: 38, ArrowDown: 40, ArrowLeft: 37, ArrowRight: 39, Space: 32 };
+function press(name, down) {
+  const e = new KeyboardEvent(down ? "keydown" : "keyup", { key: name === "Space" ? " " : name, code: name, keyCode: CODE[name], which: CODE[name], bubbles: true, cancelable: true });
+  window.dispatchEvent(e);
+}
+for (const b of document.querySelectorAll("#pad button")) {
+  const set = (down) => (e) => { e.preventDefault(); press(b.dataset.k, down); };
+  b.addEventListener("pointerdown", set(true));
+  for (const end of ["pointerup", "pointercancel", "lostpointercapture"]) b.addEventListener(end, set(false));
+  b.addEventListener("contextmenu", (e) => e.preventDefault());
+}
+$("play").onclick = () => {
+  $("gate").hidden = true; $("canvas").hidden = false; $("pad").hidden = false; $("canvas").focus();
+  if (matchMedia("(pointer: coarse)").matches) document.body.classList.add("touch");
+  const back = (text) => { $("canvas").hidden = $("pad").hidden = true; $("gate").hidden = false; $("say").textContent = text; $("play").textContent = "Play again"; $("play").onclick = () => location.reload(); };
+  window.Module = { canvas: $("canvas"), print: console.log, printErr: console.warn, onExit: () => back("The game has ended."), onAbort: () => back("The game stopped unexpectedly.") };
+  const s = document.createElement("script");
+  s.src = "game.js"; s.onerror = () => back("The game could not be loaded. Check the connection.");
+  document.body.appendChild(s);
+};
+</script>
+</body>
+</html>

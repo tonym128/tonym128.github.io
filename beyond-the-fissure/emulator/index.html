@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Fissure, in an emulator</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #0c0a16; color: #c9c6d8; font: 16px/1.5 system-ui, sans-serif; }
+  body { display: flex; flex-direction: column; }
+  header { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; align-items: baseline; padding: .6rem 1rem; }
+  h1 { font-size: 1.05rem; margin: 0; color: #ffeebb; }
+  a { color: #58e4ff; }
+  p { margin: 0; }
+  main { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; position: relative; }
+  #game { width: 100%; height: 100%; }
+  #start { position: absolute; font: inherit; font-size: 1.3rem; padding: .9rem 2.2rem; border: 0; border-radius: 4px; background: #d2323c; color: #fff; cursor: pointer; }
+  :focus-visible { outline: 3px solid #ffeebb; outline-offset: 3px; }
+  #say { position: absolute; bottom: 1rem; max-width: 40rem; padding: 0 1rem; text-align: center; }
+  kbd { border: 1px solid #5a5674; border-radius: 3px; padding: 0 .35em; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Beyond the Fissure</h1>
+  <p><kbd>&larr;</kbd> <kbd>&rarr;</kbd> move, <kbd>&uarr;</kbd> or <kbd>X</kbd> jump, <kbd>&darr;</kbd> duck, <kbd>Z</kbd> run, shoot and skip the prologue, <kbd>Enter</kbd> Start. On a phone, buttons appear.</p>
+  <p><a id="back" href="/beyond-the-fissure/play/">Back to the downloads</a></p>
+</header>
+<main><div id="game"></div><button id="start">Start</button><p id="say" role="status"></p></main>
+<script>
+const ROMS = {"megadrive": {"title": "Mega Drive", "core": "genesis_plus_gx", "rom": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-megadrive.gen", "act": 0, "jump": 8, "note": ""}, "snes": {"title": "Super Nintendo", "core": "snes9x", "rom": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes.sfc", "act": 0, "jump": 8, "note": ""}, "snes-plain": {"title": "Super Nintendo, plain cartridge", "core": "snes9x", "rom": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes-plain.sfc", "act": 0, "jump": 8, "note": ""}, "gba": {"title": "Game Boy Advance", "core": "mgba", "rom": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gba.gba", "act": 8, "jump": 0, "note": ""}};
+const $ = (id) => document.getElementById(id);
+const key = new URLSearchParams(location.search).get("on");
+const it = Object.hasOwn(ROMS, key) ? ROMS[key] : null;
+if (!it) {
+  $("start").hidden = true;
+  $("say").textContent = "There is no such version to play here. The list is on the download page.";
+} else {
+  document.title = $("title").textContent = `Beyond the Fissure on the ${it.title}`;
+  $("back").href = `/beyond-the-fissure/on/${key.replace("-plain", "")}/`;
+  $("back").textContent = "About this version";
+  $("say").textContent = "The emulator is EmulatorJS. It is fetched from its makers when you press Start." + (it.note ? " " + it.note : "");
+  $("start").onclick = () => {
+    $("start").remove(); $("say").remove();
+    const pad = { 0: ["", "BUTTON_2"], 1: ["s", "BUTTON_4"], 2: ["v", "SELECT"], 3: ["enter", "START"], 4: ["up arrow", "DPAD_UP"], 5: ["down arrow", "DPAD_DOWN"], 6: ["left arrow", "DPAD_LEFT"], 7: ["right arrow", "DPAD_RIGHT"], 8: ["", "BUTTON_1"], 9: ["a", "BUTTON_3"] };
+    pad[it.act][0] = "z"; pad[it.jump][0] = "x";
+    const one = Object.fromEntries(Object.entries(pad).map(([n, [value, value2]]) => [n, { value, value2 }]));
+    Object.assign(window, {
+      EJS_player: "#game", EJS_core: it.core, EJS_gameUrl: it.rom, EJS_gameName: `Beyond the Fissure (${it.title})`, EJS_pathtodata: "https://cdn.emulatorjs.org/4.2.3/data/",
+      EJS_startOnLoaded: true, EJS_color: "#d2323c", EJS_backgroundColor: "#0c0a16", EJS_defaultControls: { 0: one, 1: {}, 2: {}, 3: {} },
+      EJS_onGameStart: () => { window.started = true; },
+    });
+    const s = document.createElement("script");
+    s.src = "https://cdn.emulatorjs.org/4.2.3/data/loader.js";
+    s.onerror = () => { $("game").textContent = "The emulator could not be fetched. Check the connection and reload the page."; };
+    document.body.appendChild(s);
+  };
+}
+</script>
+</body>
+</html>

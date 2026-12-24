@@ -1,0 +1,20 @@
+{%- unless include.console -%}{%- include fissure/style.html -%}{%- endunless -%}{%- assign key = include.console | default: page.console -%}{%- assign clip = include.clip | default: page.clip -%}
+{%- assign c = site.data.fissure.by[key] -%}
+<div class="btf-head"><img src="{{ c.badge }}" alt=""><p><strong>{{ c.title }}</strong>{% if c.year %}, {{ c.year }}{% endif %}<br>{{ c.machine }}<br>
+{% if c.state == "plays" %}The full game plays from start to finish in an emulator, at {{ c.speed }} of full speed.{% elsif c.state == "partly" %}Starts and answers its buttons in an emulator; parts run at {{ c.speed }} of full speed.{% else %}<strong>Experimental:</strong> it is built, but nobody has started it yet.{% endif %}</p></div>
+{% if c.files.size == 0 %}<p><strong>{{ c.held }}</strong> <a href="/beyond-the-fissure/play/">The versions you can play now</a></p>{% else %}<div class="btf-buttons">
+{%- for p in c.play %}<a class="btn btn--primary btn--large" href="{{ p.url }}">{{ p.label }}</a>{% endfor -%}
+{%- for f in c.files %}<a title="The demo" class="btn {% if c.play.size == 0 and forloop.first %}btn--primary{% else %}btn--info{% endif %} btn--large" href="{{ f.url }}" download>{{ f.label }}, {{ f.size }}</a>{% endfor -%}
+</div>
+{% unless include.console %}<p style="font-size:.8em">These are the <strong>demo</strong>: the prologue and the first stage. What this page tells is about the full game, which works in the same way.</p>{% endunless %}{% endif %}
+{% unless include.console %}{% include fissure/itch.html %}{% endunless %}
+{% if clip and clip != "" %}<video class="btf-video" controls muted loop playsinline preload="metadata" poster="/images/2026/12/fissure/on/{{ clip }}-chase.png" width="640" height="400"><source src="/images/2026/12/fissure/clips/{{ clip }}.mp4" type="video/mp4"></video>
+<p style="font-size:.75em">The raptor chase of the first stage, filmed from this version in an emulator (no sound).</p>{% endif %}
+<table>
+<tr><th scope="row">Picture</th><td>{{ c.picture }}</td></tr>
+<tr><th scope="row">Buttons</th><td>{{ c.buttons }}</td></tr>
+<tr><th scope="row">How to run it</th><td>{{ c.run }}</td></tr>
+{%- for k in c.checks %}
+<tr><th scope="row">Checked in {{ k.emulator }}{% if k.file != "" %} ({{ k.file }}){% endif %}</th><td>{% if k.finished %}start to finish, {{ k.speed }}% speed{% if k.off %}, {{ k.off }}% of the picture off, sound match {{ k.sound }} of 1{% endif %}{% else %}starts, all buttons work{% endif %}</td></tr>
+{%- endfor %}
+</table>

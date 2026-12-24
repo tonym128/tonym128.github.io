@@ -1,0 +1,4 @@
+{%- unless include.console -%}{%- include fissure/style.html -%}{%- endunless -%}{%- assign key = include.console | default: page.console -%}
+{%- assign c = site.data.fissure.soon | where: "key", key | first -%}
+<div class="btf-head"><img src="{{ c.badge }}" alt=""><p><strong>{{ c.title }}</strong>, {{ c.year }}<br>{{ c.machine }}<br><strong>On its way.</strong> {{ c.state }}</p></div>
+{% unless include.console %}<p><a href="/beyond-the-fissure/play/">The versions you can play now</a> · <a href="/beyond-the-fissure/everywhere/#coming-next">what else is coming</a></p>{% endunless %}

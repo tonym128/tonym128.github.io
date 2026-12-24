@@ -1,0 +1,47 @@
+{%- comment -%} The articles in reading order: title | address | what it is about. A console's page counts as part of "Everywhere". {%- endcomment -%}
+{%- capture list -%}
+Available now, everywhere|post|The release, the trailer and every platform
+Making the game|/beyond-the-fissure/making/|The first attempt, and why it did not work
+Onto the DOS program of 1991|/beyond-the-fissure/dos/|A new game on the old game's own program
+Testing|/beyond-the-fissure/testing/|How to know that a picture is right on every machine
+Play, note, fix|/beyond-the-fissure/notes/|The notes that made it a game
+Everywhere|/beyond-the-fissure/everywhere/|One game on every console, and the story of each
+The neural version|/beyond-the-fissure/neural/|The same game as photographs
+Play and download|/beyond-the-fissure/play/|The demo for your browser, computer or console
+{%- endcapture -%}
+{%- assign parts = list | strip | newline_to_br | strip_newlines | split: "<br />" -%}
+{%- for p in site.posts -%}{%- if p.url contains "/beyond-the-fissure.html" -%}{%- assign release = p.url -%}{%- endif -%}{%- endfor -%}
+{%- comment -%} The way through the whole site: the articles, with every console, and then the coming ones, after "Everywhere". Kind | title | address | a line. {%- endcomment -%}
+{%- assign here = 0 -%}{%- assign on_console = page.console | default: page.group -%}{%- assign groups = site.data.fissure.groups -%}{%- assign done = "" -%}{%- assign soon = site.data.fissure.soon | where: "key", page.console | first -%}{%- assign way = "" -%}
+{%- for p in parts -%}
+  {%- assign f = p | split: "|" -%}{%- assign to = f[1] -%}{%- if to == "post" -%}{%- assign to = release -%}{%- endif -%}
+  {%- if page.url == to -%}{%- assign here = forloop.index -%}{%- elsif on_console and to == "/beyond-the-fissure/everywhere/" -%}{%- assign here = forloop.index -%}{%- endif -%}
+  {%- assign way = way | append: "article|" | append: f[0] | append: "|" | append: to | append: "|" | append: f[2] | append: "~~" -%}
+  {%- if to == "/beyond-the-fissure/everywhere/" -%}
+    {%- for c in site.data.fissure.consoles -%}{%- if c.group != "" -%}{%- assign mark = "," | append: c.group | append: "," -%}{%- unless done contains mark -%}{%- assign done = done | append: mark -%}{%- assign g = groups[c.group] -%}{%- assign way = way | append: "console|" | append: g.title | append: "|/beyond-the-fissure/on/" | append: c.group | append: "/|" | append: g.line | append: "~~" -%}{%- endunless -%}{%- else -%}{%- assign way = way | append: "console|" | append: c.title | append: "|" | append: c.url | append: "|" | append: c.year | append: "~~" -%}{%- endif -%}{%- endfor -%}
+    {%- for c in site.data.fissure.soon -%}{%- if c.group != "" -%}{%- assign mark = "," | append: c.group | append: "," -%}{%- unless done contains mark -%}{%- assign done = done | append: mark -%}{%- assign g = groups[c.group] -%}{%- assign way = way | append: "coming|" | append: g.title | append: "|/beyond-the-fissure/on/" | append: c.group | append: "/|" | append: g.line | append: "~~" -%}{%- endunless -%}{%- else -%}{%- assign way = way | append: "coming|" | append: c.title | append: "|" | append: c.url | append: "|" | append: "Not finished yet" | append: "~~" -%}{%- endif -%}{%- endfor -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign way = way | split: "~~" -%}{%- assign before = "" -%}{%- assign after = "" -%}{%- assign passed = false -%}{%- assign last = "" -%}
+{%- for w in way -%}
+  {%- assign f = w | split: "|" -%}
+  {%- if passed and after == "" -%}{%- assign after = w -%}{%- endif -%}
+  {%- if f[2] == page.url -%}{%- assign before = last -%}{%- assign passed = true -%}{%- endif -%}
+  {%- assign last = w -%}
+{%- endfor -%}
+<nav class="btf-series" aria-label="The articles of this series">
+<div class="btf-steps">
+{% if before != "" %}{% assign f = before | split: "|" %}<a class="btf-step" rel="prev" href="{{ f[2] }}"><span>{% if f[0] == "article" %}Previous article{% elsif f[0] == "console" %}Previous console{% else %}Previous, coming soon{% endif %}</span><strong>&larr; {{ f[1] }}</strong><span>{{ f[3] }}</span></a>{% endif %}
+{% if after != "" %}{% assign f = after | split: "|" %}<a class="btf-step btf-next" rel="next" href="{{ f[2] }}"><span>{% if f[0] == "article" %}Next article{% elsif f[0] == "console" %}Next console{% else %}Next, coming soon{% endif %}</span><strong>{{ f[1] }} &rarr;</strong><span>{{ f[3] }}</span></a>{% endif %}
+</div>
+{% if on_console or page.url == "/beyond-the-fissure/everywhere/" %}{% assign f = parts[here] | split: "|" %}<p class="btf-skip">{% if on_console %}<a href="/beyond-the-fissure/everywhere/">All the consoles</a> · {% endif %}<a href="{{ f[1] }}">Skip the consoles: {{ f[0] }}</a></p>{% endif %}
+<p class="btf-series-title">Beyond the Fissure, the series</p>
+<ol>
+{%- for p in parts -%}
+{%- assign f = p | split: "|" -%}{%- assign to = f[1] -%}{%- if to == "post" -%}{%- assign to = release -%}{%- endif %}
+{% if forloop.index == here and page.url == to %}<li class="btf-here" aria-current="page"><strong>{{ f[0] }}</strong> <em>You are here</em><br><span>{{ f[2] }}</span></li>
+{%- elsif forloop.index == here %}<li class="btf-here"><a href="{{ to }}">{{ f[0] }}</a> <em>You are here: {{ groups[page.group].title | default: site.data.fissure.by[page.console].title | default: soon.title }}</em><br><span>{{ f[2] }}</span></li>
+{%- else %}<li><a href="{{ to }}">{{ f[0] }}</a><br><span>{{ f[2] }}</span></li>{% endif -%}
+{%- endfor %}
+</ol>
+</nav>

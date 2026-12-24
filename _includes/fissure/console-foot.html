@@ -1,0 +1,3 @@
+{%- if page.group -%}{%- assign keys = site.data.fissure.groups[page.group].consoles -%}{%- else -%}{%- assign keys = page.console | split: "," -%}{%- endif -%}
+{% for k in keys %}{% assign c = site.data.fissure.by[k] %}{% if c.files.size > 0 %}<details><summary>SHA-256 of the files{% if page.group %}: {{ c.title }}{% endif %}</summary>{% for f in c.files %}<p class="btf-sum">{{ f.sha256 }}<br>{{ f.name }}</p>{% endfor %}</details>{% endif %}{% endfor %}
+{% include fissure/series.html %}
