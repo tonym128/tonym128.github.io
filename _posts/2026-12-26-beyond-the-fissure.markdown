@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Beyond the Fissure: Available Now, Everywhere"
-excerpt: "A new game on the engine of Another World, for the web, PC, DOS and 28 consoles from the NES to the Switch. Get it where you want it."
+excerpt: "A new game on the engine of Another World, for the web, PC, DOS and 29 consoles from the NES to the Switch. Get it where you want it."
 author_profile: true
 author: tonym128
 comments: false
@@ -15,7 +15,7 @@ header:
 {% include fissure/style.html %}
 Something is holding a wound in time open. Somebody has to go through it and shut it from the other side.
 
-**Beyond the Fissure** is a short cinematic platformer in flat colours, with no words, one button, and a strong opinion about standing still at the wrong moment. It runs on the virtual machine of Éric Chahi's *Another World* from 1991. And because that machine was made to be carried from computer to computer, it is out today for the web, Windows, Linux, the original DOS program, and **{{ site.data.fissure.ready }} consoles**.
+**Beyond the Fissure** is a short cinematic platformer in flat colours, with no words, one button, and a strong opinion about standing still at the wrong moment. It runs on the virtual machine of Éric Chahi's *Another World* from 1991. And because that machine was made to be carried from computer to computer, it is out today for the web, Windows, Linux, DOS, and **{{ site.data.fissure.ready }} consoles**.
 
 **Get it where you want it.**
 
@@ -32,8 +32,6 @@ The demo is the prologue and the whole first stage: a few minutes if you never d
 {% include fissure/badges.html %}
 
 A few of the demo cartridges can be played in the browser too: only the ones that run there at full speed.
-
-**On their way:** {% for c in site.data.fissure.soon %}[{{ c.title }}]({{ c.url }}){% unless forloop.last %}, {% endunless %}{% endfor %}.
 
 ## The story of making it
 
@@ -52,7 +50,7 @@ There are no spoilers in any of them. Pictures stop at the title card, which is 
 
 ## What has and has not been tested
 
-Twenty-five of the {{ site.data.fissure.ready }} consoles play the full game and the demo from start to finish in an emulator. The NES version is one of them, and it took me [three tries](/beyond-the-fissure/on/nes/). The PS Vita, Wii U and Switch versions are built and have **never been started**. A 3DO version plays to the end as well, but [there is no download of it yet](/beyond-the-fissure/on/3do/). And nothing here has been tried on a real console yet. If you have one, please try it and tell me what you see.
+Twenty-six of the {{ site.data.fissure.ready }} consoles play the full game and the demo from start to finish in an emulator. The NES version is one of them, and it took me [three tries](/beyond-the-fissure/on/nes/). The [DOS versions](/beyond-the-fissure/on/dos/) do the same on VGA, EGA and CGA cards, and in coloured text. The PS Vita, Wii U and Switch versions are built and have **never been started**. A 3DO version plays to the end as well, but [there is no download of it yet](/beyond-the-fissure/on/3do/). And nothing here has been tried on a real console yet. If you have one, please try it and tell me what you see.
 
 ## Thanks
 

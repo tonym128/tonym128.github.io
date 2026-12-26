@@ -41,17 +41,17 @@ One file each, with nothing to install. Windows may warn you because the file is
 {% endif %}{% endfor %}
 </ul>
 
-The [3DO version](/beyond-the-fissure/on/3do/) plays, and is not here yet. Its page says why. [More are on their way](/beyond-the-fissure/everywhere/#coming-next).
+The [3DO version](/beyond-the-fissure/on/3do/) plays, and is not here yet. Its page says why.
 
 You need an emulator, or a console that runs home-made programs. Each console's page says what to do with its file.
 
-## On DOS, and on other engines for Another World
+## On the program of 1991, and other engines for Another World
 
 <div class="btf-buttons">
 {% for f in site.data.fissure.dos %}<a class="btn btn--info btn--large" href="{{ f.url }}" download>{{ f.label }}, {{ f.size }}</a>{% endfor %}
 </div>
 
-These are only the demo's data. The first is for the program of the DOS demo of *Out of This World*, which you have to bring yourself. The second is for rawgl and Fabien Sanglard's interpreter. A README in each says how, and [the article](/beyond-the-fissure/dos/) says why.
+For a DOS PC there is [a version of its own](/beyond-the-fissure/on/dos/) in the list above, which needs nothing else. These two are only the demo's data. The first is for the program of the DOS demo of *Out of This World*, which you have to bring yourself. The second is for rawgl and Fabien Sanglard's interpreter. A README in each says how, and [the article](/beyond-the-fissure/dos/) says why.
 
 ## The neural version
 

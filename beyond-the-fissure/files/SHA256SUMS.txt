@@ -1,4 +1,7 @@
 63e220c47383c98abac6fa4b91dd6c00fb70859eeb31fae7dbd76803b3b0388f  beyond-the-fissure-demo-1.0.0-nes.nes
+14b7e0658faa37b8f8865cf6e3b0e6d4565b1467e40155bbef4b5c4cedfbd8e0  beyond-the-fissure-demo-1.0.0-dos.zip
+a8f6911846344545d52474d2aacc10e131f815bc3f2a2ef75abee93392825426  beyond-the-fissure-demo-1.0.0-dos-cga.zip
+d30db03112a7f8b6ba00346bf0f5ee7dea37bbc8abca1ff2fc70f300a05dccf8  beyond-the-fissure-demo-1.0.0-dos-text.zip
 7d80f16c54b1f66e1668ed68429eb3d7f369ecf969c70c25f18cb6df7e686aea  beyond-the-fissure-demo-1.0.0-mastersystem.sms
 1211b97f55c61b63d81b4352cfa2d97e8ceb8b2891923bfc920b724b4a4ea05f  beyond-the-fissure-demo-1.0.0-amiga500.zip
 0d1daced00a37555962f604383634709780549ce6f657150345b82ee33f8b6b9  beyond-the-fissure-demo-1.0.0-megadrive.gen
@@ -12,6 +15,7 @@ a7e50f74956f349c1951623f035e0e4df5425a41780feaa025c1c4e5710e9131  beyond-the-fis
 62c4305760b37b9d42782c7a60a2506ff0e5043fd34af2bf8442f3f6ccec14af  beyond-the-fissure-demo-1.0.0-saturn.zip
 54d6f91e049b86ecb868043563e8305b8186374eaf0e7ced9354605751a4ef61  beyond-the-fissure-demo-1.0.0-n64.z64
 f4e3a44e01a90946c93018d2440e60b3b280ed1284c80d30b48c6afa2c049ca7  beyond-the-fissure-demo-1.0.0-dreamcast.cdi
+859758493ebfa87758a10672b523ad586fc70481094060320fdb830c7903888f  beyond-the-fissure-demo-1.0.0-gbc.gbc
 d75fb5dc6d12bad794d19975e66836648d74e7fe73821d04bdcfb8091df7d334  beyond-the-fissure-demo-1.0.0-ps2.elf
 e6852a36c2f8b282b064388368045235fe72432fc298154b91797e07cec8020d  beyond-the-fissure-demo-1.0.0-gba.gba
 2f6d2b3e5f316da40bc1d3c02d1c6ef8bd4e15b1e2fe8bfe8773ba90e52967f5  beyond-the-fissure-demo-1.0.0-gamecube.dol
@@ -31,4 +35,4 @@ f53224d6921b795dd6e994e6c7d434dad31cc81f945728695b2e36ec0b2e7d39  beyond-the-fis
 6bb33a47c58f4d9caf38aef08f83dbbbc2fc7b6a7c5e0cda4097e0346dcbdc25  beyond-the-fissure-demo-1.0.0-windows.exe
 85e186e5d24d0c2e07ed90e6b40708a11d9e70f568a2682a636a25bf19f52612  beyond-the-fissure-demo-1.0.0-linux
 43e6a53f544b24c67a3705ea3ea20742e80abec284234b85f8fcbf0836fea49a  beyond-the-fissure-demo-1.0.0-dos-data.zip
-0e41c1959496ca3487663fd622a36210c4634e45f25b057d5ac0a654d159dee2  beyond-the-fissure-demo-1.0.0-engine-data.zip
+3240978e21bddce0e10b86dc0ce2afa726643bac092fa7126ba4f21db6b49c19  beyond-the-fissure-demo-1.0.0-engine-data.zip

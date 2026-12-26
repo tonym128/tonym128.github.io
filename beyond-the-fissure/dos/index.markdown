@@ -66,6 +66,10 @@ The modern engines take ten seconds for the same.
 
 [Take the data](/beyond-the-fissure/play/) and your own copy of the *Out of This World* demo. Put our files over the ones in a **copy** of its folder, and start it in DOSBox. That program is not here, because it is not mine to give. The files here hold our own demo, the first stage. The full game has a set for it too.
 
+## And then a program of our own
+
+Borrowing the old program left two wishes open. You have to bring it yourself, and it only knows the cards of its day in its own way. So there is now [a DOS version of our own](/beyond-the-fissure/on/dos/), which needs nothing else. It runs on VGA, EGA and CGA cards, and for good measure in coloured letters.
+
 The program of the full *Out of This World* should take the other set of files. I have not tried it.
 
 {% include fissure/series.html %}

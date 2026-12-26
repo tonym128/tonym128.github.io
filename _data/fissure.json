@@ -1,31 +1,8 @@
 {
  "version": "1.0.0",
  "itch": "",
- "ready": 28,
- "soon": [
-  {
-   "key": "ega",
-   "title": "DOS with an EGA card",
-   "year": 1984,
-   "machine": "a PC with the graphics card from before VGA",
-   "picture": "320x200, 16 colours",
-   "state": "Being planned. There is nothing to play yet.",
-   "group": "coming-next",
-   "url": "/beyond-the-fissure/on/coming-next/#ega",
-   "badge": "/images/2026/12/fissure/badges/ega.svg"
-  },
-  {
-   "key": "gbc",
-   "title": "Game Boy Color",
-   "year": 1998,
-   "machine": "an 8-bit processor at up to 8.4 MHz, 32 KB of memory",
-   "picture": "160 pixels wide, four colours in a tile",
-   "state": "Being planned. There is nothing to play yet.",
-   "group": "coming-next",
-   "url": "/beyond-the-fissure/on/coming-next/#gbc",
-   "badge": "/images/2026/12/fissure/badges/gbc.svg"
-  }
- ],
+ "ready": 29,
+ "soon": [],
  "groups": {
   "gamecube-wii": {
    "title": "GameCube and Wii",
@@ -50,14 +27,6 @@
     "vita",
     "wiiu",
     "switch"
-   ]
-  },
-  "coming-next": {
-   "title": "Coming next",
-   "line": "EGA and Game Boy Color",
-   "consoles": [
-    "ega",
-    "gbc"
    ]
   }
  },
@@ -99,6 +68,86 @@
    "url": "/beyond-the-fissure/on/nes/",
    "badge": "/images/2026/12/fissure/badges/nes.svg",
    "before": "chgame",
+   "after": "dos"
+  },
+  {
+   "key": "dos",
+   "title": "DOS PC",
+   "year": 1984,
+   "kind": "pc",
+   "machine": "a 286 or better with a VGA, EGA or CGA card, and about 600 KB of free memory",
+   "picture": "320x200 in 16 colours, 4 on CGA, or 80x50 characters",
+   "run": "Unzip the one for your card into a folder and type FISSURE (EGA and VGA), FISSCGA or FISSTEXT. On a newer computer, do that in DOSBox. Sound is from a Sound Blaster or the PC's own speaker.",
+   "buttons": "Arrow keys, up jumps; Space or Enter acts, P pauses, Esc leaves",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dos.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dos.zip",
+     "label": "EGA and VGA (.zip)",
+     "size": "0.9 MB",
+     "sha256": "14b7e0658faa37b8f8865cf6e3b0e6d4565b1467e40155bbef4b5c4cedfbd8e0"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dos-cga.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dos-cga.zip",
+     "label": "CGA (.zip)",
+     "size": "0.9 MB",
+     "sha256": "a8f6911846344545d52474d2aacc10e131f815bc3f2a2ef75abee93392825426"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dos-text.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dos-text.zip",
+     "label": "In coloured text (.zip)",
+     "size": "0.9 MB",
+     "sha256": "d30db03112a7f8b6ba00346bf0f5ee7dea37bbc8abca1ff2fc70f300a05dccf8"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "DOSBox Pure, VGA",
+     "finished": true,
+     "speed": 100,
+     "off": 0.29,
+     "sound": 0.98,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "DOSBox Pure, EGA",
+     "finished": true,
+     "speed": 100,
+     "off": 0.89,
+     "sound": 0.96,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "DOSBox Pure, CGA",
+     "finished": true,
+     "speed": 100,
+     "off": 0.36,
+     "sound": 0.98,
+     "buttons": true
+    },
+    {
+     "file": "text",
+     "emulator": "DOSBox Pure, VGA",
+     "finished": true,
+     "speed": 100,
+     "off": 1.18,
+     "sound": 0.94,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/dos/",
+   "badge": "/images/2026/12/fissure/badges/dos.svg",
+   "before": "nes",
    "after": "mastersystem"
   },
   {
@@ -142,7 +191,7 @@
    "group": "mastersystem-gamegear",
    "url": "/beyond-the-fissure/on/mastersystem-gamegear/#mastersystem",
    "badge": "/images/2026/12/fissure/badges/mastersystem.svg",
-   "before": "nes",
+   "before": "dos",
    "after": "amiga500"
   },
   {
@@ -674,6 +723,59 @@
    "url": "/beyond-the-fissure/on/dreamcast/",
    "badge": "/images/2026/12/fissure/badges/dreamcast.svg",
    "before": "n64",
+   "after": "gbc"
+  },
+  {
+   "key": "gbc",
+   "title": "Game Boy Color",
+   "year": 1998,
+   "kind": "hand",
+   "machine": "an 8-bit processor at up to 8.4 MHz, 32 KB of memory",
+   "picture": "160x100, 32 colours at most, four in a tile",
+   "run": "mGBA or SameBoy, or a flash cartridge that takes 4 MB with 32 KB of memory (MBC5). It is only for the Color, not for the grey Game Boy.",
+   "buttons": "B acts, A or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gbc.gbc",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gbc.gbc",
+     "label": "Cartridge (.gbc)",
+     "size": "2.1 MB",
+     "sha256": "859758493ebfa87758a10672b523ad586fc70481094060320fdb830c7903888f"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "mGBA",
+     "finished": true,
+     "speed": 95,
+     "off": 1.56,
+     "sound": 0.83,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "SameBoy",
+     "finished": true,
+     "speed": 95,
+     "off": 1.59,
+     "sound": 0.83,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "95%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=gbc"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/gbc/",
+   "badge": "/images/2026/12/fissure/badges/gbc.svg",
+   "before": "dreamcast",
    "after": "ps2"
   },
   {
@@ -712,7 +814,7 @@
    "group": "",
    "url": "/beyond-the-fissure/on/ps2/",
    "badge": "/images/2026/12/fissure/badges/ps2.svg",
-   "before": "dreamcast",
+   "before": "gbc",
    "after": "gba"
   },
   {
@@ -1301,6 +1403,86 @@
    "url": "/beyond-the-fissure/on/nes/",
    "badge": "/images/2026/12/fissure/badges/nes.svg",
    "before": "chgame",
+   "after": "dos"
+  },
+  "dos": {
+   "key": "dos",
+   "title": "DOS PC",
+   "year": 1984,
+   "kind": "pc",
+   "machine": "a 286 or better with a VGA, EGA or CGA card, and about 600 KB of free memory",
+   "picture": "320x200 in 16 colours, 4 on CGA, or 80x50 characters",
+   "run": "Unzip the one for your card into a folder and type FISSURE (EGA and VGA), FISSCGA or FISSTEXT. On a newer computer, do that in DOSBox. Sound is from a Sound Blaster or the PC's own speaker.",
+   "buttons": "Arrow keys, up jumps; Space or Enter acts, P pauses, Esc leaves",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dos.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dos.zip",
+     "label": "EGA and VGA (.zip)",
+     "size": "0.9 MB",
+     "sha256": "14b7e0658faa37b8f8865cf6e3b0e6d4565b1467e40155bbef4b5c4cedfbd8e0"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dos-cga.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dos-cga.zip",
+     "label": "CGA (.zip)",
+     "size": "0.9 MB",
+     "sha256": "a8f6911846344545d52474d2aacc10e131f815bc3f2a2ef75abee93392825426"
+    },
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-dos-text.zip",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dos-text.zip",
+     "label": "In coloured text (.zip)",
+     "size": "0.9 MB",
+     "sha256": "d30db03112a7f8b6ba00346bf0f5ee7dea37bbc8abca1ff2fc70f300a05dccf8"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "DOSBox Pure, VGA",
+     "finished": true,
+     "speed": 100,
+     "off": 0.29,
+     "sound": 0.98,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "DOSBox Pure, EGA",
+     "finished": true,
+     "speed": 100,
+     "off": 0.89,
+     "sound": 0.96,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "DOSBox Pure, CGA",
+     "finished": true,
+     "speed": 100,
+     "off": 0.36,
+     "sound": 0.98,
+     "buttons": true
+    },
+    {
+     "file": "text",
+     "emulator": "DOSBox Pure, VGA",
+     "finished": true,
+     "speed": 100,
+     "off": 1.18,
+     "sound": 0.94,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "100%",
+   "play": [],
+   "group": "",
+   "url": "/beyond-the-fissure/on/dos/",
+   "badge": "/images/2026/12/fissure/badges/dos.svg",
+   "before": "nes",
    "after": "mastersystem"
   },
   "mastersystem": {
@@ -1344,7 +1526,7 @@
    "group": "mastersystem-gamegear",
    "url": "/beyond-the-fissure/on/mastersystem-gamegear/#mastersystem",
    "badge": "/images/2026/12/fissure/badges/mastersystem.svg",
-   "before": "nes",
+   "before": "dos",
    "after": "amiga500"
   },
   "amiga500": {
@@ -1876,6 +2058,59 @@
    "url": "/beyond-the-fissure/on/dreamcast/",
    "badge": "/images/2026/12/fissure/badges/dreamcast.svg",
    "before": "n64",
+   "after": "gbc"
+  },
+  "gbc": {
+   "key": "gbc",
+   "title": "Game Boy Color",
+   "year": 1998,
+   "kind": "hand",
+   "machine": "an 8-bit processor at up to 8.4 MHz, 32 KB of memory",
+   "picture": "160x100, 32 colours at most, four in a tile",
+   "run": "mGBA or SameBoy, or a flash cartridge that takes 4 MB with 32 KB of memory (MBC5). It is only for the Color, not for the grey Game Boy.",
+   "buttons": "B acts, A or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gbc.gbc",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gbc.gbc",
+     "label": "Cartridge (.gbc)",
+     "size": "2.1 MB",
+     "sha256": "859758493ebfa87758a10672b523ad586fc70481094060320fdb830c7903888f"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "mGBA",
+     "finished": true,
+     "speed": 95,
+     "off": 1.56,
+     "sound": 0.83,
+     "buttons": true
+    },
+    {
+     "file": "",
+     "emulator": "SameBoy",
+     "finished": true,
+     "speed": 95,
+     "off": 1.59,
+     "sound": 0.83,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "95%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=gbc"
+    }
+   ],
+   "group": "",
+   "url": "/beyond-the-fissure/on/gbc/",
+   "badge": "/images/2026/12/fissure/badges/gbc.svg",
+   "before": "dreamcast",
    "after": "ps2"
   },
   "ps2": {
@@ -1914,7 +2149,7 @@
    "group": "",
    "url": "/beyond-the-fissure/on/ps2/",
    "badge": "/images/2026/12/fissure/badges/ps2.svg",
-   "before": "dreamcast",
+   "before": "gbc",
    "after": "gba"
   },
   "gba": {
@@ -2494,7 +2729,7 @@
    "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-engine-data.zip",
    "label": "Data for rawgl and other engines",
    "size": "0.4 MB",
-   "sha256": "0e41c1959496ca3487663fd622a36210c4634e45f25b057d5ac0a654d159dee2"
+   "sha256": "3240978e21bddce0e10b86dc0ce2afa726643bac092fa7126ba4f21db6b49c19"
   }
  ]
 }
