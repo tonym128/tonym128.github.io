@@ -6,7 +6,7 @@ group: coming-next
 author_profile: true
 toc: true
 toc_label: "On this page"
-excerpt: "EGA, Master System, Game Gear and Game Boy Color: what I expect, before I know better."
+excerpt: "EGA and Game Boy Color: what I expect, before I know better."
 header:
   teaser: /images/2026/12/fissure/everywhere.jpg
   og_image: /images/2026/12/fissure/everywhere.jpg
@@ -33,44 +33,6 @@ The DOS files already have colours for this card. My program picked the nearest 
 ### The plan
 
 Palettes of their own for this card, chosen scene by scene so that nothing you have to tell apart becomes one. Later cards and screens can show 16 of 64 colours. Where that works, they should get the better set.
-
-## Master System
-{: #mastersystem}
-
-{% include fissure/soon.html console="mastersystem" %}
-
-Sega's 8-bit console has a Z80 at 3.58 MHz and 8 KB of memory. It is the NES's old rival, and the [NES version](/beyond-the-fissure/on/nes/) shows what to expect: it can be done, and it will not be fast.
-
-### What I expect
-
-**Easier than on the NES:** colour. Each tile can have 16 colours, not three and a background. The palette has 64 to choose from.
-
-**Hard:** moving the picture. There is nothing to draw in, only tiles. The video chip has 16 KB for them, not even enough for a full screen of tiles that are all different. So the picture will be smaller, and only the tiles that changed will be sent.
-
-**Hardest:** memory. One page of the game's own picture is 32 KB, and there are four. The console has 8 KB for everything. Whatever can be drawn ahead of time has to be in the cartridge.
-
-### The plan
-
-One engine for this and the [Game Gear](/beyond-the-fissure/on/coming-next/#gamegear), as they are nearly the same machine inside. The shapes are drawn on my PC when the cartridge is made, as on the [Mega Drive](/beyond-the-fissure/on/megadrive/) and the [plain SNES cartridge](/beyond-the-fissure/on/snes/).
-
-## Game Gear
-{: #gamegear}
-
-{% include fissure/soon.html console="gamegear" %}
-
-Inside, the Game Gear is a Master System with a small screen and a larger box of paints. That is a very good trade for this game.
-
-### What I expect
-
-**Easy:** the size. The screen is 160 pixels wide and 144 high. The whole picture fits into the video memory with no tile used twice, which the Master System cannot do.
-
-**Easy, for once:** colour. There are 4096 to choose from, exactly as many as on the Amiga, so our palettes can be taken over as they are.
-
-**Hard:** everything else is as on the [Master System](/beyond-the-fissure/on/coming-next/#mastersystem): a Z80 at 3.58 MHz and 8 KB of memory. The hero will also be very small.
-
-### The plan
-
-The same engine as the Master System's, with another window and other colours. This one will probably come first, because its picture is the smaller of the two.
 
 ## Game Boy Color
 {: #gbc}

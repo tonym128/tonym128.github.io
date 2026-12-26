@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Everywhere: One Game, 26 Consoles"
+title: "Everywhere: One Game, 28 Consoles"
 excerpt: "Why port a game to everything from the NES to the Switch, what a console has to be able to do, and the story of each of them."
 author_profile: true
 permalink: /beyond-the-fissure/everywhere/
@@ -31,9 +31,9 @@ The first and last take an afternoon. The second is the whole history of games c
 
 | | Consoles |
 |---|---|
-| **A port that somebody had made**, with our game in it | [PlayStation](/beyond-the-fissure/on/ps1/), [DS](/beyond-the-fissure/on/ds/), [32X](/beyond-the-fissure/on/32x/), and two of my own: [N64](/beyond-the-fissure/on/n64/), [NES](/beyond-the-fissure/on/nes/) |
+| **A port that somebody had made**, with our game in it | [PlayStation](/beyond-the-fissure/on/ps1/), [DS](/beyond-the-fissure/on/ds/), [32X](/beyond-the-fissure/on/32x/), and one of my own: [N64](/beyond-the-fissure/on/n64/) |
 | **The PC version's engine**, with a thin layer for the console | [Dreamcast](/beyond-the-fissure/on/dreamcast/), [GameCube](/beyond-the-fissure/on/gamecube-wii/#gamecube), [Wii](/beyond-the-fissure/on/gamecube-wii/#wii), [PSP](/beyond-the-fissure/on/psp/), [3DS](/beyond-the-fissure/on/3ds/), [PS2](/beyond-the-fissure/on/ps2/), [Android](/beyond-the-fissure/on/android/), [OUYA](/beyond-the-fissure/on/ouya/), [Xbox](/beyond-the-fissure/on/xbox/), and the untested [Vita](/beyond-the-fissure/on/first-start/#vita), [Wii U](/beyond-the-fissure/on/first-start/#wiiu), [Switch](/beyond-the-fissure/on/first-start/#switch) |
-| **An engine of its own**, for one that had none | [Mega Drive](/beyond-the-fissure/on/megadrive/), [Super Nintendo](/beyond-the-fissure/on/snes/), [Game Boy Advance](/beyond-the-fissure/on/gba/), [Saturn](/beyond-the-fissure/on/saturn/), [Amiga 500](/beyond-the-fissure/on/amiga500/) and [1200](/beyond-the-fissure/on/amiga/), [Jaguar](/beyond-the-fissure/on/jaguar/), [3DO](/beyond-the-fissure/on/3do/) |
+| **An engine of its own**, for one that had none | [NES](/beyond-the-fissure/on/nes/), [Master System and Game Gear](/beyond-the-fissure/on/mastersystem-gamegear/), [Mega Drive](/beyond-the-fissure/on/megadrive/), [Super Nintendo](/beyond-the-fissure/on/snes/), [Game Boy Advance](/beyond-the-fissure/on/gba/), [Saturn](/beyond-the-fissure/on/saturn/), [Amiga 500](/beyond-the-fissure/on/amiga500/) and [1200](/beyond-the-fissure/on/amiga/), [Jaguar](/beyond-the-fissure/on/jaguar/), [3DO](/beyond-the-fissure/on/3do/) |
 | **Something else entirely** | [CHGame](/beyond-the-fissure/on/chgame/), with 20 KB of memory, and [PICO-8](/beyond-the-fissure/on/pico8/), which does not exist |
 
 ## All of them

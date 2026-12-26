@@ -11,8 +11,8 @@ feature_row:
   - image_path: /images/2026/12/fissure/poster.jpg
     alt: "Beyond the Fissure: the title over a valley at sunset"
     title: "Beyond the Fissure"
-    excerpt: "My own game on the engine of Another World, on 26 consoles from the NES to the Switch, on Windows, Linux and DOS. Play the demo in your browser, or get it where you want it."
-    url: "/2026/12/24/beyond-the-fissure.html"
+    excerpt: "My own game on the engine of Another World, on 28 consoles from the NES to the Switch, on Windows, Linux and DOS. Play the demo in your browser, or get it where you want it."
+    url: "/2026/12/26/beyond-the-fissure.html"
     btn_label: "Play the Demo"
     btn_class: "btn--primary"
   - image_path: /images/2026/12/another-nes-poster.jpg

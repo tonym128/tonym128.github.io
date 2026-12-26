@@ -1,7 +1,7 @@
 {
  "version": "1.0.0",
  "itch": "",
- "ready": 26,
+ "ready": 28,
  "soon": [
   {
    "key": "ega",
@@ -13,28 +13,6 @@
    "group": "coming-next",
    "url": "/beyond-the-fissure/on/coming-next/#ega",
    "badge": "/images/2026/12/fissure/badges/ega.svg"
-  },
-  {
-   "key": "mastersystem",
-   "title": "Master System",
-   "year": 1985,
-   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
-   "picture": "16 or more of 64 colours",
-   "state": "In the works, together with the Game Gear. There is nothing to play yet.",
-   "group": "coming-next",
-   "url": "/beyond-the-fissure/on/coming-next/#mastersystem",
-   "badge": "/images/2026/12/fissure/badges/mastersystem.svg"
-  },
-  {
-   "key": "gamegear",
-   "title": "Game Gear",
-   "year": 1990,
-   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
-   "picture": "160 pixels wide, 16 or more of 4096 colours",
-   "state": "In the works, together with the Master System. There is nothing to play yet.",
-   "group": "coming-next",
-   "url": "/beyond-the-fissure/on/coming-next/#gamegear",
-   "badge": "/images/2026/12/fissure/badges/gamegear.svg"
   },
   {
    "key": "gbc",
@@ -57,6 +35,14 @@
     "wii"
    ]
   },
+  "mastersystem-gamegear": {
+   "title": "Master System and Game Gear",
+   "line": "1985 and 1990",
+   "consoles": [
+    "mastersystem",
+    "gamegear"
+   ]
+  },
   "first-start": {
    "title": "Still waiting for a first start",
    "line": "PS Vita, Wii U and Switch",
@@ -68,11 +54,9 @@
   },
   "coming-next": {
    "title": "Coming next",
-   "line": "EGA, Master System, Game Gear and Game Boy Color",
+   "line": "EGA and Game Boy Color",
    "consoles": [
     "ega",
-    "mastersystem",
-    "gamegear",
     "gbc"
    ]
   }
@@ -84,24 +68,24 @@
    "year": 1983,
    "kind": "home",
    "machine": "6502 at 1.79 MHz, 2 KB of memory",
-   "picture": "160x96, up to 13 colours",
-   "run": "Any emulator that knows the MMC5 mapper (Mesen is the one we test in), or a flash cartridge with MMC5.",
-   "buttons": "A runs, shoots and carries on; up jumps; Start skips the prologue; Select restarts the stage",
+   "picture": "256x200 and scrolling, up to 25 colours",
+   "run": "Any emulator that knows the MMC5 mapper (Mesen is the one we test in), or a flash cartridge that takes MMC5 with 1 MB of program and 1 MB of tiles.",
+   "buttons": "B acts, A or up jumps, Start pauses",
    "files": [
     {
      "name": "beyond-the-fissure-demo-1.0.0-nes.nes",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-nes.nes",
      "label": "Cartridge (.nes)",
-     "size": "0.5 MB",
-     "sha256": "78167c2814c4d93da9a6a8b4cf883d38938782192f5ab2f6024f57fc9840294e"
+     "size": "2.1 MB",
+     "sha256": "63e220c47383c98abac6fa4b91dd6c00fb70859eeb31fae7dbd76803b3b0388f"
     }
    ],
    "checks": [
     {
      "file": "",
-     "emulator": "agnes",
+     "emulator": "Mesen",
      "finished": true,
-     "speed": "40 to 65",
+     "speed": 96,
      "off": null,
      "sound": null,
      "buttons": true
@@ -109,12 +93,56 @@
    ],
    "state": "plays",
    "held": "",
-   "speed": "40 to 65%",
+   "speed": "96%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/nes/",
    "badge": "/images/2026/12/fissure/badges/nes.svg",
    "before": "chgame",
+   "after": "mastersystem"
+  },
+  {
+   "key": "mastersystem",
+   "title": "Master System",
+   "year": 1985,
+   "kind": "home",
+   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
+   "picture": "160x100, 16 of 64 colours",
+   "run": "Genesis Plus GX is the one we test in. A flash cartridge has to take 4 MB with Sega's mapper and have 32 KB of memory of its own.",
+   "buttons": "Button 1 acts, 2 or up jumps, the console's Pause button pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-mastersystem.sms",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-mastersystem.sms",
+     "label": "Cartridge (.sms)",
+     "size": "2.1 MB",
+     "sha256": "7d80f16c54b1f66e1668ed68429eb3d7f369ecf969c70c25f18cb6df7e686aea"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Genesis Plus GX",
+     "finished": true,
+     "speed": 89,
+     "off": 3.65,
+     "sound": 0.7,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "89%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=mastersystem"
+    }
+   ],
+   "group": "mastersystem-gamegear",
+   "url": "/beyond-the-fissure/on/mastersystem-gamegear/#mastersystem",
+   "badge": "/images/2026/12/fissure/badges/mastersystem.svg",
+   "before": "nes",
    "after": "amiga500"
   },
   {
@@ -132,7 +160,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga500.zip",
      "label": "Floppy disk (.adf)",
      "size": "0.5 MB",
-     "sha256": "c0cd857b9be864f1b753a6a155f6b71a77ff8f8ba258e62fe330c331e855cbe3"
+     "sha256": "1211b97f55c61b63d81b4352cfa2d97e8ceb8b2891923bfc920b724b4a4ea05f"
     }
    ],
    "checks": [
@@ -141,7 +169,7 @@
      "emulator": "PUAE",
      "finished": true,
      "speed": 88,
-     "off": 0.67,
+     "off": 0.64,
      "sound": 0.8,
      "buttons": true
     }
@@ -153,7 +181,7 @@
    "group": "",
    "url": "/beyond-the-fissure/on/amiga500/",
    "badge": "/images/2026/12/fissure/badges/amiga500.svg",
-   "before": "nes",
+   "before": "mastersystem",
    "after": "megadrive"
   },
   {
@@ -171,7 +199,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-megadrive.gen",
      "label": "Cartridge (.gen)",
      "size": "4.2 MB",
-     "sha256": "f54e81cb5d566aac210ebe673e383bbc4a692d827110e63feb5dfaa3f2d523d3"
+     "sha256": "0d1daced00a37555962f604383634709780549ce6f657150345b82ee33f8b6b9"
     }
    ],
    "checks": [
@@ -180,8 +208,8 @@
      "emulator": "PicoDrive",
      "finished": true,
      "speed": 99,
-     "off": 2.48,
-     "sound": 0.93,
+     "off": 2.6,
+     "sound": 0.95,
      "buttons": true
     },
     {
@@ -189,7 +217,7 @@
      "emulator": "Genesis Plus GX",
      "finished": true,
      "speed": 99,
-     "off": 2.75,
+     "off": 2.81,
      "sound": 0.91,
      "buttons": true
     }
@@ -207,6 +235,50 @@
    "url": "/beyond-the-fissure/on/megadrive/",
    "badge": "/images/2026/12/fissure/badges/megadrive.svg",
    "before": "amiga500",
+   "after": "gamegear"
+  },
+  {
+   "key": "gamegear",
+   "title": "Game Gear",
+   "year": 1990,
+   "kind": "hand",
+   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
+   "picture": "160x100, 16 of 4096 colours",
+   "run": "Genesis Plus GX is the one we test in. A flash cartridge has to take 4 MB with Sega's mapper and have 32 KB of memory of its own.",
+   "buttons": "Button 1 acts, 2 or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gamegear.gg",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gamegear.gg",
+     "label": "Cartridge (.gg)",
+     "size": "2.1 MB",
+     "sha256": "5d834562127da7dd7ca9bbbc89d5e49df14d7b9e94350e8ad0123e534d824564"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Genesis Plus GX",
+     "finished": true,
+     "speed": 89,
+     "off": 1.26,
+     "sound": 0.72,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "89%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=gamegear"
+    }
+   ],
+   "group": "mastersystem-gamegear",
+   "url": "/beyond-the-fissure/on/mastersystem-gamegear/#gamegear",
+   "badge": "/images/2026/12/fissure/badges/gamegear.svg",
+   "before": "megadrive",
    "after": "snes"
   },
   {
@@ -224,14 +296,14 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes.sfc",
      "label": "Cartridge with SA-1 (.sfc)",
      "size": "4.2 MB",
-     "sha256": "845031f5ea981ac26768149d7c16cb715e933a43f42d5da24eafe74f71a2c7a1"
+     "sha256": "2617ab4768bcd6bb63317eb897654ba6b9c6b4a1cbcf8e71e9ac65b2e99f9d8d"
     },
     {
      "name": "beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
      "label": "Plain cartridge (.sfc)",
      "size": "4.2 MB",
-     "sha256": "4a4b8ac19feb5d17178d6c7d36dba7ac96b532547286a7ac839b1f5e7f8046fe"
+     "sha256": "32fefb3670c3ce73db33bc808a572b6b6eb5ee0f30bdc374791eba40bde3ef81"
     }
    ],
    "checks": [
@@ -240,8 +312,8 @@
      "emulator": "Snes9x",
      "finished": true,
      "speed": 98,
-     "off": 1.52,
-     "sound": 0.9,
+     "off": 1.51,
+     "sound": 0.89,
      "buttons": true
     },
     {
@@ -249,8 +321,8 @@
      "emulator": "bsnes",
      "finished": true,
      "speed": 97,
-     "off": 2.05,
-     "sound": 0.88,
+     "off": 2.08,
+     "sound": 0.87,
      "buttons": true
     },
     {
@@ -258,8 +330,8 @@
      "emulator": "Snes9x",
      "finished": true,
      "speed": 97,
-     "off": 1.73,
-     "sound": 0.86,
+     "off": 1.72,
+     "sound": 0.87,
      "buttons": true
     },
     {
@@ -267,7 +339,7 @@
      "emulator": "bsnes",
      "finished": true,
      "speed": 97,
-     "off": 2.37,
+     "off": 2.32,
      "sound": 0.89,
      "buttons": true
     }
@@ -288,7 +360,7 @@
    "group": "",
    "url": "/beyond-the-fissure/on/snes/",
    "badge": "/images/2026/12/fissure/badges/snes.svg",
-   "before": "megadrive",
+   "before": "gamegear",
    "after": "amiga"
   },
   {
@@ -306,7 +378,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga.hdf",
      "label": "Hard disk image (.hdf)",
      "size": "8.4 MB",
-     "sha256": "74b9223551bca4ee0ff4330f9bd8ad95119a1b268df7bd8585756c6a1e409b85"
+     "sha256": "1e21fd41928988b4224a7368329770acb4d06a1aba5e7b6c2854ba4ce4828412"
     }
    ],
    "checks": [
@@ -314,15 +386,15 @@
      "file": "",
      "emulator": "PUAE",
      "finished": true,
-     "speed": 96,
-     "off": 0.17,
-     "sound": 0.82,
+     "speed": 97,
+     "off": 0.42,
+     "sound": 0.93,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "96%",
+   "speed": "97%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/amiga/",
@@ -376,7 +448,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-jaguar.j64",
      "label": "Cartridge (.j64)",
      "size": "2.1 MB",
-     "sha256": "91855ee93a448e8ff41390791025e9d3b7a0b2c7e4513d995e0bb5308a4b6f06"
+     "sha256": "e4ce6966d44f5ceae547cb918d67b172fea082209753a697e9bd1f6b6a88069f"
     }
    ],
    "checks": [
@@ -385,7 +457,7 @@
      "emulator": "Virtual Jaguar",
      "finished": true,
      "speed": 97,
-     "off": 0.17,
+     "off": 0.18,
      "sound": 0.87,
      "buttons": true
     }
@@ -415,7 +487,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps1.zip",
      "label": "Disc (.bin and .cue)",
      "size": "0.5 MB",
-     "sha256": "5d3fbfdef08beaa3a5b4bf99d71b4862242721a6aaa69458afe4a48423dee9ab"
+     "sha256": "1dc741a4c105a22568215202bea4bb8b9cac5ffb11bbfa23c1905c6fd5aeb857"
     }
    ],
    "checks": [
@@ -425,7 +497,7 @@
      "finished": true,
      "speed": 94,
      "off": 0.15,
-     "sound": 0.94,
+     "sound": 0.95,
      "buttons": true
     },
     {
@@ -434,7 +506,7 @@
      "finished": true,
      "speed": 97,
      "off": 0.15,
-     "sound": 0.92,
+     "sound": 0.94,
      "buttons": true
     }
    ],
@@ -463,7 +535,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-32x.32x",
      "label": "Cartridge (.32x)",
      "size": "4.2 MB",
-     "sha256": "d70ed4e8c2226a9a3e2729261bbd7d520f832e059ec29fb5f674c428192431ba"
+     "sha256": "a7e50f74956f349c1951623f035e0e4df5425a41780feaa025c1c4e5710e9131"
     }
    ],
    "checks": [
@@ -471,15 +543,15 @@
      "file": "",
      "emulator": "PicoDrive",
      "finished": true,
-     "speed": 99,
+     "speed": 100,
      "off": 0.18,
-     "sound": 0.95,
+     "sound": 0.97,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "99%",
+   "speed": "100%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/32x/",
@@ -502,7 +574,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-saturn.zip",
      "label": "Disc (.iso and .cue)",
      "size": "1.2 MB",
-     "sha256": "509a6e3151c837f18ac7f44e199ab8ff8a370b1029c4f574a52224dd5318f94b"
+     "sha256": "62c4305760b37b9d42782c7a60a2506ff0e5043fd34af2bf8442f3f6ccec14af"
     }
    ],
    "checks": [
@@ -511,7 +583,7 @@
      "emulator": "Yabause",
      "finished": true,
      "speed": 97,
-     "off": 0.17,
+     "off": 0.18,
      "sound": 0.95,
      "buttons": true
     }
@@ -541,7 +613,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-n64.z64",
      "label": "Cartridge (.z64)",
      "size": "1.1 MB",
-     "sha256": "f9adcea3fe8a6fc29bda24dfa2ec38e4ca09bd0aa0b22fb62c242a0483e610b5"
+     "sha256": "54d6f91e049b86ecb868043563e8305b8186374eaf0e7ced9354605751a4ef61"
     }
    ],
    "checks": [
@@ -550,7 +622,7 @@
      "emulator": "ParaLLEl N64",
      "finished": true,
      "speed": 103,
-     "off": 1.88,
+     "off": 1.87,
      "sound": 0.97,
      "buttons": true
     }
@@ -580,7 +652,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dreamcast.cdi",
      "label": "Disc image (.cdi)",
      "size": "2.9 MB",
-     "sha256": "b3908601ef98a0bb6557942c5d9a73ca6f4979c191905b480e167589c4eba178"
+     "sha256": "f4e3a44e01a90946c93018d2440e60b3b280ed1284c80d30b48c6afa2c049ca7"
     }
    ],
    "checks": [
@@ -619,7 +691,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps2.elf",
      "label": "Program (.elf)",
      "size": "0.7 MB",
-     "sha256": "cddb514bf80c3103d381e0f9baa83ff77c6234fef3217b0565e29e44b59a071b"
+     "sha256": "d75fb5dc6d12bad794d19975e66836648d74e7fe73821d04bdcfb8091df7d334"
     }
    ],
    "checks": [
@@ -658,7 +730,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gba.gba",
      "label": "Cartridge (.gba)",
      "size": "2.1 MB",
-     "sha256": "6686dc519d44c937215fdf42a15409259a4019004d2b53e4cd64f380a53dae85"
+     "sha256": "e6852a36c2f8b282b064388368045235fe72432fc298154b91797e07cec8020d"
     }
    ],
    "checks": [
@@ -667,8 +739,8 @@
      "emulator": "mGBA",
      "finished": true,
      "speed": 100,
-     "off": 1.05,
-     "sound": 0.98,
+     "off": 1.07,
+     "sound": 0.99,
      "buttons": true
     }
    ],
@@ -702,7 +774,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gamecube.dol",
      "label": "Program (.dol)",
      "size": "1.9 MB",
-     "sha256": "6d6ca0b1e1e335ca53998a90b95395509ebe01dcf740cf1f9cc9cd3c42ea81dd"
+     "sha256": "2f6d2b3e5f316da40bc1d3c02d1c6ef8bd4e15b1e2fe8bfe8773ba90e52967f5"
     }
    ],
    "checks": [
@@ -711,8 +783,8 @@
      "emulator": "Dolphin",
      "finished": true,
      "speed": 100,
-     "off": 0.03,
-     "sound": 0.92,
+     "off": 0.0,
+     "sound": 0.94,
      "buttons": true
     }
    ],
@@ -741,7 +813,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-xbox.iso",
      "label": "Disc image (.iso)",
      "size": "1.9 MB",
-     "sha256": "7e9c37522751b6045e86e82b060155978cc48e2f9a891f3c043a3923f5e7546b"
+     "sha256": "660a7f9eb83f942848af10ce30aec10542ffa3e3a15e377a9f78c9ab525c6607"
     }
    ],
    "checks": [
@@ -749,15 +821,15 @@
      "file": "",
      "emulator": "xemu",
      "finished": true,
-     "speed": 97,
-     "off": 0.05,
-     "sound": 0.79,
+     "speed": 100,
+     "off": 0.06,
+     "sound": 0.98,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "97%",
+   "speed": "100%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/xbox/",
@@ -780,7 +852,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ds.nds",
      "label": "Cartridge (.nds)",
      "size": "1.0 MB",
-     "sha256": "74bb1f0e7771ee27c23daa4fa1f71800c6dd0f2d867d199397fccce370d28f12"
+     "sha256": "443109504ab2543d8ae61394b97c236e7b81b97d595f29d980895c22f6e78e5e"
     },
     {
      "name": "beyond-the-fissure-demo-1.0.0-ds-source.zip",
@@ -795,15 +867,15 @@
      "file": "",
      "emulator": "DeSmuME",
      "finished": true,
-     "speed": 94,
-     "off": 2.24,
-     "sound": 0.97,
+     "speed": 93,
+     "off": 2.26,
+     "sound": 0.96,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "94%",
+   "speed": "93%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/ds/",
@@ -826,7 +898,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-psp.PBP",
      "label": "Program (.PBP)",
      "size": "2.4 MB",
-     "sha256": "fa42f08d2fb0218d957443aeb667a9a756ecc7c7e338ff10b81816775004d87a"
+     "sha256": "cb052ac221814f0d9dce5512a435e49bb4209a9caa9f8f456d5836de6c85f976"
     }
    ],
    "checks": [
@@ -865,7 +937,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wii.dol",
      "label": "Program (.dol)",
      "size": "2.1 MB",
-     "sha256": "3504cfdfca7fc1227afd565f13a26ba180b53dd825528f163d53c1da97f77c9b"
+     "sha256": "44cc99a72509db8a70cb094d2c4719e7dbab4a83cd3d57b1fd277bedbf46b529"
     }
    ],
    "checks": [
@@ -874,8 +946,8 @@
      "emulator": "Dolphin",
      "finished": true,
      "speed": 100,
-     "off": 0.14,
-     "sound": 0.91,
+     "off": 0.25,
+     "sound": 0.93,
      "buttons": true
     }
    ],
@@ -903,8 +975,8 @@
      "name": "beyond-the-fissure-demo-1.0.0-android.apk",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-android.apk",
      "label": "App (.apk)",
-     "size": "2.9 MB",
-     "sha256": "8d6c0dda5489e108f5fe942f47a619c2f56a7a0f93ca55f43a617e83372426c0"
+     "size": "2.8 MB",
+     "sha256": "f53224d6921b795dd6e994e6c7d434dad31cc81f945728695b2e36ec0b2e7d39"
     }
    ],
    "checks": [
@@ -943,7 +1015,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-3ds.3dsx",
      "label": "Program (.3dsx)",
      "size": "0.8 MB",
-     "sha256": "009d41a77091715a09400df7bc21ba1a8ce4609ac8e6fdef091ecfc0f35b2ee0"
+     "sha256": "0ba57be8723d74bb6f75d8ecf51904af949caea06161bb56a8c2cc7d754f6b14"
     }
    ],
    "checks": [
@@ -982,7 +1054,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-vita.vpk",
      "label": "Program (.vpk)",
      "size": "1.5 MB",
-     "sha256": "3047c8f20c1d8f94ab56dff0fa440aec88739c1688acae54c1c17afe4099d828"
+     "sha256": "5e60e7e8d82222f36b5073e4816c4d28f9c1463ad1ce1781b48aaa2d122a5fa3"
     }
    ],
    "checks": [],
@@ -1011,7 +1083,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wiiu.wuhb",
      "label": "Program (.wuhb)",
      "size": "1.0 MB",
-     "sha256": "680db91ad58f503f278e6a422b338b01e49657c8377923f3d8b35aca7a1fa59d"
+     "sha256": "390006731fe104cc1e69b114c0380fb2d8acd122b3742fbe944171a72e834d0f"
     }
    ],
    "checks": [],
@@ -1040,7 +1112,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ouya.apk",
      "label": "App (.apk)",
      "size": "1.1 MB",
-     "sha256": "78f67d20dcc0601c9e608b3df01943ce9324ccef516c5116f4def968f14d113f"
+     "sha256": "82fef8db7e2eeb2f346a06832beb5fc81d589d96067951e2e0f2788c231fc265"
     }
    ],
    "checks": [
@@ -1077,9 +1149,9 @@
     {
      "name": "beyond-the-fissure-demo-1.0.0-pico8.zip",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-pico8.zip",
-     "label": "9 cartridges (.zip)",
+     "label": "8 cartridges (.zip)",
      "size": "0.1 MB",
-     "sha256": "a65de7e0d0678a7ae1a75ecd8aae6cfce58c28bc647d373ece0f6da69d3cecde"
+     "sha256": "13f960234a2b2cea0b72a4ea6c13c8758ae5d37a42ec10814e5d222d6d993ae5"
     }
    ],
    "checks": [
@@ -1088,8 +1160,8 @@
      "emulator": "PICO-8",
      "finished": true,
      "speed": 99,
-     "off": 2.99,
-     "sound": 0.84,
+     "off": 1.71,
+     "sound": 0.85,
      "buttons": null
     },
     {
@@ -1132,7 +1204,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-switch.nro",
      "label": "Program (.nro)",
      "size": "7.5 MB",
-     "sha256": "df31ef41b5d5ec662626968dfdea55dd77a48baa2bbccf48a00e373d9dfd73f9"
+     "sha256": "9377e7fffca890f445d5860fa32ddfe9da60cc74083880cbeda289a7498e91a0"
     }
    ],
    "checks": [],
@@ -1161,7 +1233,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-chgame.chgame",
      "label": "Program (.chgame)",
      "size": "0.1 MB",
-     "sha256": "016ac66c1f76960454d6008d94981ff0d2ea51d1246e51f9081cacffc96660fe"
+     "sha256": "4565fc238f3788d4531bb84db527f3bd48bb542258d8059e5b20ac7e433f7564"
     }
    ],
    "checks": [
@@ -1198,24 +1270,24 @@
    "year": 1983,
    "kind": "home",
    "machine": "6502 at 1.79 MHz, 2 KB of memory",
-   "picture": "160x96, up to 13 colours",
-   "run": "Any emulator that knows the MMC5 mapper (Mesen is the one we test in), or a flash cartridge with MMC5.",
-   "buttons": "A runs, shoots and carries on; up jumps; Start skips the prologue; Select restarts the stage",
+   "picture": "256x200 and scrolling, up to 25 colours",
+   "run": "Any emulator that knows the MMC5 mapper (Mesen is the one we test in), or a flash cartridge that takes MMC5 with 1 MB of program and 1 MB of tiles.",
+   "buttons": "B acts, A or up jumps, Start pauses",
    "files": [
     {
      "name": "beyond-the-fissure-demo-1.0.0-nes.nes",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-nes.nes",
      "label": "Cartridge (.nes)",
-     "size": "0.5 MB",
-     "sha256": "78167c2814c4d93da9a6a8b4cf883d38938782192f5ab2f6024f57fc9840294e"
+     "size": "2.1 MB",
+     "sha256": "63e220c47383c98abac6fa4b91dd6c00fb70859eeb31fae7dbd76803b3b0388f"
     }
    ],
    "checks": [
     {
      "file": "",
-     "emulator": "agnes",
+     "emulator": "Mesen",
      "finished": true,
-     "speed": "40 to 65",
+     "speed": 96,
      "off": null,
      "sound": null,
      "buttons": true
@@ -1223,12 +1295,56 @@
    ],
    "state": "plays",
    "held": "",
-   "speed": "40 to 65%",
+   "speed": "96%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/nes/",
    "badge": "/images/2026/12/fissure/badges/nes.svg",
    "before": "chgame",
+   "after": "mastersystem"
+  },
+  "mastersystem": {
+   "key": "mastersystem",
+   "title": "Master System",
+   "year": 1985,
+   "kind": "home",
+   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
+   "picture": "160x100, 16 of 64 colours",
+   "run": "Genesis Plus GX is the one we test in. A flash cartridge has to take 4 MB with Sega's mapper and have 32 KB of memory of its own.",
+   "buttons": "Button 1 acts, 2 or up jumps, the console's Pause button pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-mastersystem.sms",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-mastersystem.sms",
+     "label": "Cartridge (.sms)",
+     "size": "2.1 MB",
+     "sha256": "7d80f16c54b1f66e1668ed68429eb3d7f369ecf969c70c25f18cb6df7e686aea"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Genesis Plus GX",
+     "finished": true,
+     "speed": 89,
+     "off": 3.65,
+     "sound": 0.7,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "89%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=mastersystem"
+    }
+   ],
+   "group": "mastersystem-gamegear",
+   "url": "/beyond-the-fissure/on/mastersystem-gamegear/#mastersystem",
+   "badge": "/images/2026/12/fissure/badges/mastersystem.svg",
+   "before": "nes",
    "after": "amiga500"
   },
   "amiga500": {
@@ -1246,7 +1362,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga500.zip",
      "label": "Floppy disk (.adf)",
      "size": "0.5 MB",
-     "sha256": "c0cd857b9be864f1b753a6a155f6b71a77ff8f8ba258e62fe330c331e855cbe3"
+     "sha256": "1211b97f55c61b63d81b4352cfa2d97e8ceb8b2891923bfc920b724b4a4ea05f"
     }
    ],
    "checks": [
@@ -1255,7 +1371,7 @@
      "emulator": "PUAE",
      "finished": true,
      "speed": 88,
-     "off": 0.67,
+     "off": 0.64,
      "sound": 0.8,
      "buttons": true
     }
@@ -1267,7 +1383,7 @@
    "group": "",
    "url": "/beyond-the-fissure/on/amiga500/",
    "badge": "/images/2026/12/fissure/badges/amiga500.svg",
-   "before": "nes",
+   "before": "mastersystem",
    "after": "megadrive"
   },
   "megadrive": {
@@ -1285,7 +1401,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-megadrive.gen",
      "label": "Cartridge (.gen)",
      "size": "4.2 MB",
-     "sha256": "f54e81cb5d566aac210ebe673e383bbc4a692d827110e63feb5dfaa3f2d523d3"
+     "sha256": "0d1daced00a37555962f604383634709780549ce6f657150345b82ee33f8b6b9"
     }
    ],
    "checks": [
@@ -1294,8 +1410,8 @@
      "emulator": "PicoDrive",
      "finished": true,
      "speed": 99,
-     "off": 2.48,
-     "sound": 0.93,
+     "off": 2.6,
+     "sound": 0.95,
      "buttons": true
     },
     {
@@ -1303,7 +1419,7 @@
      "emulator": "Genesis Plus GX",
      "finished": true,
      "speed": 99,
-     "off": 2.75,
+     "off": 2.81,
      "sound": 0.91,
      "buttons": true
     }
@@ -1321,6 +1437,50 @@
    "url": "/beyond-the-fissure/on/megadrive/",
    "badge": "/images/2026/12/fissure/badges/megadrive.svg",
    "before": "amiga500",
+   "after": "gamegear"
+  },
+  "gamegear": {
+   "key": "gamegear",
+   "title": "Game Gear",
+   "year": 1990,
+   "kind": "hand",
+   "machine": "Z80 at 3.58 MHz, 8 KB of memory",
+   "picture": "160x100, 16 of 4096 colours",
+   "run": "Genesis Plus GX is the one we test in. A flash cartridge has to take 4 MB with Sega's mapper and have 32 KB of memory of its own.",
+   "buttons": "Button 1 acts, 2 or up jumps, Start pauses",
+   "files": [
+    {
+     "name": "beyond-the-fissure-demo-1.0.0-gamegear.gg",
+     "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gamegear.gg",
+     "label": "Cartridge (.gg)",
+     "size": "2.1 MB",
+     "sha256": "5d834562127da7dd7ca9bbbc89d5e49df14d7b9e94350e8ad0123e534d824564"
+    }
+   ],
+   "checks": [
+    {
+     "file": "",
+     "emulator": "Genesis Plus GX",
+     "finished": true,
+     "speed": 89,
+     "off": 1.26,
+     "sound": 0.72,
+     "buttons": true
+    }
+   ],
+   "state": "plays",
+   "held": "",
+   "speed": "89%",
+   "play": [
+    {
+     "label": "Play the demo online",
+     "url": "/beyond-the-fissure/emulator/?on=gamegear"
+    }
+   ],
+   "group": "mastersystem-gamegear",
+   "url": "/beyond-the-fissure/on/mastersystem-gamegear/#gamegear",
+   "badge": "/images/2026/12/fissure/badges/gamegear.svg",
+   "before": "megadrive",
    "after": "snes"
   },
   "snes": {
@@ -1338,14 +1498,14 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes.sfc",
      "label": "Cartridge with SA-1 (.sfc)",
      "size": "4.2 MB",
-     "sha256": "845031f5ea981ac26768149d7c16cb715e933a43f42d5da24eafe74f71a2c7a1"
+     "sha256": "2617ab4768bcd6bb63317eb897654ba6b9c6b4a1cbcf8e71e9ac65b2e99f9d8d"
     },
     {
      "name": "beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-snes-plain.sfc",
      "label": "Plain cartridge (.sfc)",
      "size": "4.2 MB",
-     "sha256": "4a4b8ac19feb5d17178d6c7d36dba7ac96b532547286a7ac839b1f5e7f8046fe"
+     "sha256": "32fefb3670c3ce73db33bc808a572b6b6eb5ee0f30bdc374791eba40bde3ef81"
     }
    ],
    "checks": [
@@ -1354,8 +1514,8 @@
      "emulator": "Snes9x",
      "finished": true,
      "speed": 98,
-     "off": 1.52,
-     "sound": 0.9,
+     "off": 1.51,
+     "sound": 0.89,
      "buttons": true
     },
     {
@@ -1363,8 +1523,8 @@
      "emulator": "bsnes",
      "finished": true,
      "speed": 97,
-     "off": 2.05,
-     "sound": 0.88,
+     "off": 2.08,
+     "sound": 0.87,
      "buttons": true
     },
     {
@@ -1372,8 +1532,8 @@
      "emulator": "Snes9x",
      "finished": true,
      "speed": 97,
-     "off": 1.73,
-     "sound": 0.86,
+     "off": 1.72,
+     "sound": 0.87,
      "buttons": true
     },
     {
@@ -1381,7 +1541,7 @@
      "emulator": "bsnes",
      "finished": true,
      "speed": 97,
-     "off": 2.37,
+     "off": 2.32,
      "sound": 0.89,
      "buttons": true
     }
@@ -1402,7 +1562,7 @@
    "group": "",
    "url": "/beyond-the-fissure/on/snes/",
    "badge": "/images/2026/12/fissure/badges/snes.svg",
-   "before": "megadrive",
+   "before": "gamegear",
    "after": "amiga"
   },
   "amiga": {
@@ -1420,7 +1580,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-amiga.hdf",
      "label": "Hard disk image (.hdf)",
      "size": "8.4 MB",
-     "sha256": "74b9223551bca4ee0ff4330f9bd8ad95119a1b268df7bd8585756c6a1e409b85"
+     "sha256": "1e21fd41928988b4224a7368329770acb4d06a1aba5e7b6c2854ba4ce4828412"
     }
    ],
    "checks": [
@@ -1428,15 +1588,15 @@
      "file": "",
      "emulator": "PUAE",
      "finished": true,
-     "speed": 96,
-     "off": 0.17,
-     "sound": 0.82,
+     "speed": 97,
+     "off": 0.42,
+     "sound": 0.93,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "96%",
+   "speed": "97%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/amiga/",
@@ -1490,7 +1650,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-jaguar.j64",
      "label": "Cartridge (.j64)",
      "size": "2.1 MB",
-     "sha256": "91855ee93a448e8ff41390791025e9d3b7a0b2c7e4513d995e0bb5308a4b6f06"
+     "sha256": "e4ce6966d44f5ceae547cb918d67b172fea082209753a697e9bd1f6b6a88069f"
     }
    ],
    "checks": [
@@ -1499,7 +1659,7 @@
      "emulator": "Virtual Jaguar",
      "finished": true,
      "speed": 97,
-     "off": 0.17,
+     "off": 0.18,
      "sound": 0.87,
      "buttons": true
     }
@@ -1529,7 +1689,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps1.zip",
      "label": "Disc (.bin and .cue)",
      "size": "0.5 MB",
-     "sha256": "5d3fbfdef08beaa3a5b4bf99d71b4862242721a6aaa69458afe4a48423dee9ab"
+     "sha256": "1dc741a4c105a22568215202bea4bb8b9cac5ffb11bbfa23c1905c6fd5aeb857"
     }
    ],
    "checks": [
@@ -1539,7 +1699,7 @@
      "finished": true,
      "speed": 94,
      "off": 0.15,
-     "sound": 0.94,
+     "sound": 0.95,
      "buttons": true
     },
     {
@@ -1548,7 +1708,7 @@
      "finished": true,
      "speed": 97,
      "off": 0.15,
-     "sound": 0.92,
+     "sound": 0.94,
      "buttons": true
     }
    ],
@@ -1577,7 +1737,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-32x.32x",
      "label": "Cartridge (.32x)",
      "size": "4.2 MB",
-     "sha256": "d70ed4e8c2226a9a3e2729261bbd7d520f832e059ec29fb5f674c428192431ba"
+     "sha256": "a7e50f74956f349c1951623f035e0e4df5425a41780feaa025c1c4e5710e9131"
     }
    ],
    "checks": [
@@ -1585,15 +1745,15 @@
      "file": "",
      "emulator": "PicoDrive",
      "finished": true,
-     "speed": 99,
+     "speed": 100,
      "off": 0.18,
-     "sound": 0.95,
+     "sound": 0.97,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "99%",
+   "speed": "100%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/32x/",
@@ -1616,7 +1776,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-saturn.zip",
      "label": "Disc (.iso and .cue)",
      "size": "1.2 MB",
-     "sha256": "509a6e3151c837f18ac7f44e199ab8ff8a370b1029c4f574a52224dd5318f94b"
+     "sha256": "62c4305760b37b9d42782c7a60a2506ff0e5043fd34af2bf8442f3f6ccec14af"
     }
    ],
    "checks": [
@@ -1625,7 +1785,7 @@
      "emulator": "Yabause",
      "finished": true,
      "speed": 97,
-     "off": 0.17,
+     "off": 0.18,
      "sound": 0.95,
      "buttons": true
     }
@@ -1655,7 +1815,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-n64.z64",
      "label": "Cartridge (.z64)",
      "size": "1.1 MB",
-     "sha256": "f9adcea3fe8a6fc29bda24dfa2ec38e4ca09bd0aa0b22fb62c242a0483e610b5"
+     "sha256": "54d6f91e049b86ecb868043563e8305b8186374eaf0e7ced9354605751a4ef61"
     }
    ],
    "checks": [
@@ -1664,7 +1824,7 @@
      "emulator": "ParaLLEl N64",
      "finished": true,
      "speed": 103,
-     "off": 1.88,
+     "off": 1.87,
      "sound": 0.97,
      "buttons": true
     }
@@ -1694,7 +1854,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-dreamcast.cdi",
      "label": "Disc image (.cdi)",
      "size": "2.9 MB",
-     "sha256": "b3908601ef98a0bb6557942c5d9a73ca6f4979c191905b480e167589c4eba178"
+     "sha256": "f4e3a44e01a90946c93018d2440e60b3b280ed1284c80d30b48c6afa2c049ca7"
     }
    ],
    "checks": [
@@ -1733,7 +1893,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ps2.elf",
      "label": "Program (.elf)",
      "size": "0.7 MB",
-     "sha256": "cddb514bf80c3103d381e0f9baa83ff77c6234fef3217b0565e29e44b59a071b"
+     "sha256": "d75fb5dc6d12bad794d19975e66836648d74e7fe73821d04bdcfb8091df7d334"
     }
    ],
    "checks": [
@@ -1772,7 +1932,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gba.gba",
      "label": "Cartridge (.gba)",
      "size": "2.1 MB",
-     "sha256": "6686dc519d44c937215fdf42a15409259a4019004d2b53e4cd64f380a53dae85"
+     "sha256": "e6852a36c2f8b282b064388368045235fe72432fc298154b91797e07cec8020d"
     }
    ],
    "checks": [
@@ -1781,8 +1941,8 @@
      "emulator": "mGBA",
      "finished": true,
      "speed": 100,
-     "off": 1.05,
-     "sound": 0.98,
+     "off": 1.07,
+     "sound": 0.99,
      "buttons": true
     }
    ],
@@ -1816,7 +1976,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-gamecube.dol",
      "label": "Program (.dol)",
      "size": "1.9 MB",
-     "sha256": "6d6ca0b1e1e335ca53998a90b95395509ebe01dcf740cf1f9cc9cd3c42ea81dd"
+     "sha256": "2f6d2b3e5f316da40bc1d3c02d1c6ef8bd4e15b1e2fe8bfe8773ba90e52967f5"
     }
    ],
    "checks": [
@@ -1825,8 +1985,8 @@
      "emulator": "Dolphin",
      "finished": true,
      "speed": 100,
-     "off": 0.03,
-     "sound": 0.92,
+     "off": 0.0,
+     "sound": 0.94,
      "buttons": true
     }
    ],
@@ -1855,7 +2015,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-xbox.iso",
      "label": "Disc image (.iso)",
      "size": "1.9 MB",
-     "sha256": "7e9c37522751b6045e86e82b060155978cc48e2f9a891f3c043a3923f5e7546b"
+     "sha256": "660a7f9eb83f942848af10ce30aec10542ffa3e3a15e377a9f78c9ab525c6607"
     }
    ],
    "checks": [
@@ -1863,15 +2023,15 @@
      "file": "",
      "emulator": "xemu",
      "finished": true,
-     "speed": 97,
-     "off": 0.05,
-     "sound": 0.79,
+     "speed": 100,
+     "off": 0.06,
+     "sound": 0.98,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "97%",
+   "speed": "100%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/xbox/",
@@ -1894,7 +2054,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ds.nds",
      "label": "Cartridge (.nds)",
      "size": "1.0 MB",
-     "sha256": "74bb1f0e7771ee27c23daa4fa1f71800c6dd0f2d867d199397fccce370d28f12"
+     "sha256": "443109504ab2543d8ae61394b97c236e7b81b97d595f29d980895c22f6e78e5e"
     },
     {
      "name": "beyond-the-fissure-demo-1.0.0-ds-source.zip",
@@ -1909,15 +2069,15 @@
      "file": "",
      "emulator": "DeSmuME",
      "finished": true,
-     "speed": 94,
-     "off": 2.24,
-     "sound": 0.97,
+     "speed": 93,
+     "off": 2.26,
+     "sound": 0.96,
      "buttons": true
     }
    ],
    "state": "plays",
    "held": "",
-   "speed": "94%",
+   "speed": "93%",
    "play": [],
    "group": "",
    "url": "/beyond-the-fissure/on/ds/",
@@ -1940,7 +2100,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-psp.PBP",
      "label": "Program (.PBP)",
      "size": "2.4 MB",
-     "sha256": "fa42f08d2fb0218d957443aeb667a9a756ecc7c7e338ff10b81816775004d87a"
+     "sha256": "cb052ac221814f0d9dce5512a435e49bb4209a9caa9f8f456d5836de6c85f976"
     }
    ],
    "checks": [
@@ -1979,7 +2139,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wii.dol",
      "label": "Program (.dol)",
      "size": "2.1 MB",
-     "sha256": "3504cfdfca7fc1227afd565f13a26ba180b53dd825528f163d53c1da97f77c9b"
+     "sha256": "44cc99a72509db8a70cb094d2c4719e7dbab4a83cd3d57b1fd277bedbf46b529"
     }
    ],
    "checks": [
@@ -1988,8 +2148,8 @@
      "emulator": "Dolphin",
      "finished": true,
      "speed": 100,
-     "off": 0.14,
-     "sound": 0.91,
+     "off": 0.25,
+     "sound": 0.93,
      "buttons": true
     }
    ],
@@ -2017,8 +2177,8 @@
      "name": "beyond-the-fissure-demo-1.0.0-android.apk",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-android.apk",
      "label": "App (.apk)",
-     "size": "2.9 MB",
-     "sha256": "8d6c0dda5489e108f5fe942f47a619c2f56a7a0f93ca55f43a617e83372426c0"
+     "size": "2.8 MB",
+     "sha256": "f53224d6921b795dd6e994e6c7d434dad31cc81f945728695b2e36ec0b2e7d39"
     }
    ],
    "checks": [
@@ -2057,7 +2217,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-3ds.3dsx",
      "label": "Program (.3dsx)",
      "size": "0.8 MB",
-     "sha256": "009d41a77091715a09400df7bc21ba1a8ce4609ac8e6fdef091ecfc0f35b2ee0"
+     "sha256": "0ba57be8723d74bb6f75d8ecf51904af949caea06161bb56a8c2cc7d754f6b14"
     }
    ],
    "checks": [
@@ -2096,7 +2256,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-vita.vpk",
      "label": "Program (.vpk)",
      "size": "1.5 MB",
-     "sha256": "3047c8f20c1d8f94ab56dff0fa440aec88739c1688acae54c1c17afe4099d828"
+     "sha256": "5e60e7e8d82222f36b5073e4816c4d28f9c1463ad1ce1781b48aaa2d122a5fa3"
     }
    ],
    "checks": [],
@@ -2125,7 +2285,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-wiiu.wuhb",
      "label": "Program (.wuhb)",
      "size": "1.0 MB",
-     "sha256": "680db91ad58f503f278e6a422b338b01e49657c8377923f3d8b35aca7a1fa59d"
+     "sha256": "390006731fe104cc1e69b114c0380fb2d8acd122b3742fbe944171a72e834d0f"
     }
    ],
    "checks": [],
@@ -2154,7 +2314,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-ouya.apk",
      "label": "App (.apk)",
      "size": "1.1 MB",
-     "sha256": "78f67d20dcc0601c9e608b3df01943ce9324ccef516c5116f4def968f14d113f"
+     "sha256": "82fef8db7e2eeb2f346a06832beb5fc81d589d96067951e2e0f2788c231fc265"
     }
    ],
    "checks": [
@@ -2191,9 +2351,9 @@
     {
      "name": "beyond-the-fissure-demo-1.0.0-pico8.zip",
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-pico8.zip",
-     "label": "9 cartridges (.zip)",
+     "label": "8 cartridges (.zip)",
      "size": "0.1 MB",
-     "sha256": "a65de7e0d0678a7ae1a75ecd8aae6cfce58c28bc647d373ece0f6da69d3cecde"
+     "sha256": "13f960234a2b2cea0b72a4ea6c13c8758ae5d37a42ec10814e5d222d6d993ae5"
     }
    ],
    "checks": [
@@ -2202,8 +2362,8 @@
      "emulator": "PICO-8",
      "finished": true,
      "speed": 99,
-     "off": 2.99,
-     "sound": 0.84,
+     "off": 1.71,
+     "sound": 0.85,
      "buttons": null
     },
     {
@@ -2246,7 +2406,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-switch.nro",
      "label": "Program (.nro)",
      "size": "7.5 MB",
-     "sha256": "df31ef41b5d5ec662626968dfdea55dd77a48baa2bbccf48a00e373d9dfd73f9"
+     "sha256": "9377e7fffca890f445d5860fa32ddfe9da60cc74083880cbeda289a7498e91a0"
     }
    ],
    "checks": [],
@@ -2275,7 +2435,7 @@
      "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-chgame.chgame",
      "label": "Program (.chgame)",
      "size": "0.1 MB",
-     "sha256": "016ac66c1f76960454d6008d94981ff0d2ea51d1246e51f9081cacffc96660fe"
+     "sha256": "4565fc238f3788d4531bb84db527f3bd48bb542258d8059e5b20ac7e433f7564"
     }
    ],
    "checks": [
@@ -2311,14 +2471,14 @@
    "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-windows.exe",
    "label": "Windows (.exe)",
    "size": "2.5 MB",
-   "sha256": "2e21c8c3cac6ef81670c37bfd8490b93aa9b6a67182dd8a5f00578184f1d853e"
+   "sha256": "6bb33a47c58f4d9caf38aef08f83dbbbc2fc7b6a7c5e0cda4097e0346dcbdc25"
   },
   {
    "name": "beyond-the-fissure-demo-1.0.0-linux",
    "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-linux",
    "label": "Linux",
    "size": "2.9 MB",
-   "sha256": "f8f90d6d485033fda5dc49493651227e5dddc0999d1e1a889fc647907605f76b"
+   "sha256": "85e186e5d24d0c2e07ed90e6b40708a11d9e70f568a2682a636a25bf19f52612"
   }
  ],
  "dos": [
@@ -2334,7 +2494,7 @@
    "url": "/beyond-the-fissure/files/beyond-the-fissure-demo-1.0.0-engine-data.zip",
    "label": "Data for rawgl and other engines",
    "size": "0.4 MB",
-   "sha256": "043047aad5180f159f1540716825a55a152088939ca231026ff2610bb3c98b06"
+   "sha256": "0e41c1959496ca3487663fd622a36210c4634e45f25b057d5ac0a654d159dee2"
   }
  ]
 }

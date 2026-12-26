@@ -1,11 +1,11 @@
 ---
 layout: single
 title: "Beyond the Fissure: Available Now, Everywhere"
-excerpt: "A new game on the engine of Another World, for the web, PC, DOS and 26 consoles from the NES to the Switch. Get it where you want it."
+excerpt: "A new game on the engine of Another World, for the web, PC, DOS and 28 consoles from the NES to the Switch. Get it where you want it."
 author_profile: true
 author: tonym128
 comments: false
-date: 2026-12-24 00:00:00+00:00
+date: 2026-12-26 00:00:00+00:00
 header:
   teaser: /images/2026/12/fissure/poster.jpg
   overlay_image: /images/2026/12/fissure/poster.jpg
@@ -52,7 +52,7 @@ There are no spoilers in any of them. Pictures stop at the title card, which is 
 
 ## What has and has not been tested
 
-Twenty-three of the {{ site.data.fissure.ready }} consoles play the full game and the demo from start to finish in an emulator. The NES version is one of them, at about half speed. The PS Vita, Wii U and Switch versions are built and have **never been started**. A 3DO version plays to the end as well, but [there is no download of it yet](/beyond-the-fissure/on/3do/). And nothing here has been tried on a real console yet. If you have one, please try it and tell me what you see.
+Twenty-five of the {{ site.data.fissure.ready }} consoles play the full game and the demo from start to finish in an emulator. The NES version is one of them, and it took me [three tries](/beyond-the-fissure/on/nes/). The PS Vita, Wii U and Switch versions are built and have **never been started**. A 3DO version plays to the end as well, but [there is no download of it yet](/beyond-the-fissure/on/3do/). And nothing here has been tried on a real console yet. If you have one, please try it and tell me what you see.
 
 ## Thanks
 
