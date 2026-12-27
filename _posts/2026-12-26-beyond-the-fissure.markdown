@@ -21,11 +21,13 @@ Something is holding a wound in time open. Somebody has to go through it and shu
 
 <video class="btf-video" controls playsinline preload="metadata" poster="/images/2026/12/fissure/poster.jpg" width="1920" height="1080"><source src="/images/2026/12/fissure/trailer.mp4" type="video/mp4"></video>
 
-<div class="btf-buttons"><a class="btn btn--primary btn--large" href="/beyond-the-fissure/web/">Play the demo now</a><a class="btn btn--info btn--large" href="/beyond-the-fissure/play/">Get the demo for your console</a></div>
+<div class="btf-buttons"><a class="btn btn--primary btn--large" href="/beyond-the-fissure/web/">Play the demo now</a><a class="btn btn--info btn--large" href="/beyond-the-fissure/play/">Get the demo for your console</a><a class="btn btn--large" href="https://tonym128.github.io/beyond-the-fissure-demo/">Engines &amp; demo repo</a></div>
 
 {% include fissure/itch.html %}
 
 The demo is the prologue and the whole first stage: a few minutes if you never die. You will die. The later stages are only in the full game, and it comes for all the same systems.
+
+The source code for all of our custom engines, the demo ROMs, repeatable builds, and redistributable Linux libretro emulator cores are published in [beyond-the-fissure-demo](https://github.com/tonym128/beyond-the-fissure-demo) ([project page](https://tonym128.github.io/beyond-the-fissure-demo/)). No game source code is included.
 
 ## Every platform
 
